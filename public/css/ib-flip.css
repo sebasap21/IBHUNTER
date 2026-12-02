@@ -1,0 +1,287 @@
+.home-capabilities {
+  padding: clamp(44px, 7vw, 72px) 0 64px !important;
+  background: #f1f3f6 !important;
+}
+
+.home-capabilities .container {
+  width: min(100% - 48px, 1200px);
+  max-width: 1200px;
+}
+
+.home-capabilities-heading {
+  display: grid !important;
+  justify-items: center !important;
+  align-items: center !important;
+  flex-direction: column !important;
+  gap: 0 !important;
+  margin-bottom: 30px;
+  text-align: center !important;
+}
+
+.home-capabilities-kicker {
+  margin-bottom: 8px;
+  color: #d72e45;
+  font-size: .62rem;
+  font-weight: 700;
+  letter-spacing: .12em;
+  text-transform: uppercase;
+  text-align: center !important;
+}
+
+.home-capabilities .home-capabilities-heading h2 {
+  max-width: 760px;
+  margin: 0 auto !important;
+  color: #172436;
+  font-family: "Space Grotesk", "DM Sans", sans-serif;
+  font-size: clamp(1.7rem, 3.2vw, 2.45rem);
+  font-weight: 700;
+  letter-spacing: -.035em;
+  line-height: 1.15;
+  text-align: center !important;
+}
+
+.home-capabilities-intro {
+  max-width: 740px;
+  margin: 10px auto 0 !important;
+  color: #657185;
+  font-size: .88rem;
+  line-height: 1.55;
+  text-align: center !important;
+}
+
+.home-capability-grid {
+  display: grid !important;
+  grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+  gap: 24px !important;
+}
+
+.home-service-card {
+  position: relative;
+  display: flex;
+  min-width: 0;
+  flex-direction: column;
+  padding: 0;
+  overflow: hidden;
+  color: #192638;
+  background: #fff;
+  border: 1px solid #dfe4ea;
+  border-top: 3px solid #172436;
+  border-radius: 13px;
+  box-shadow: 0 8px 18px rgba(19, 34, 52, .1);
+}
+
+.home-service-card__media {
+  position: relative;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 3.3 / 1;
+  overflow: hidden;
+  background: #0b2038;
+}
+
+.home-service-card__media img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  object-position: center;
+  display: block;
+}
+
+.home-service-card__body {
+  display: flex;
+  flex-direction: column;
+  flex: 1 1 auto;
+  padding: 21px 24px 19px;
+}
+
+.home-service-card--executive {
+  color: #f7f9fc;
+  background: #111e30;
+  border-color: #111e30;
+  border-top-color: #d72e45;
+}
+
+.home-service-card__eyebrow {
+  display: flex;
+  min-height: 26px;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  color: #506078;
+  font-size: .61rem;
+  font-weight: 700;
+  letter-spacing: .09em;
+  line-height: 1.3;
+  text-transform: uppercase;
+}
+
+.home-service-card--executive .home-service-card__eyebrow {
+  color: #e54b60;
+}
+
+.home-service-card__icon {
+  display: grid;
+  width: 28px;
+  height: 28px;
+  flex: 0 0 28px;
+  place-items: center;
+  color: #63748a;
+  background: #f1f3f6;
+  border-radius: 50%;
+}
+
+.home-service-card--executive .home-service-card__icon {
+  color: #ed556b;
+  background: #344052;
+}
+
+.home-service-card h3 {
+  margin: 13px 0 4px;
+  color: #192638;
+  font-family: "Space Grotesk", "DM Sans", sans-serif;
+  font-size: clamp(1.05rem, 1.9vw, 1.35rem);
+  font-weight: 700;
+  letter-spacing: -.025em;
+  line-height: 1.25;
+}
+
+.home-service-card--executive h3 {
+  color: #fff !important;
+}
+
+.home-service-card__description {
+  margin: 0;
+  color: #58667a;
+  font-size: .77rem;
+  line-height: 1.55;
+}
+
+.home-service-card--executive .home-service-card__description {
+  color: #c3ccda !important;
+}
+
+.home-service-card__list {
+  display: grid;
+  gap: 7px;
+  margin: 12px 0 16px;
+  padding: 0;
+  list-style: none;
+}
+
+.home-service-card__list li {
+  display: flex;
+  align-items: flex-start;
+  gap: 7px;
+  color: #46546a;
+  font-size: .68rem;
+  line-height: 1.4;
+}
+
+.home-service-card__list li > i {
+  flex: 0 0 auto;
+  margin-top: 2px;
+  color: #536781;
+  font-size: .72rem;
+}
+
+.home-service-card__list strong {
+  color: #2b394d;
+  font-weight: 700;
+}
+
+.home-service-card--executive .home-service-card__list li {
+  color: #c3ccda;
+}
+
+.home-service-card--executive .home-service-card__list li > i {
+  color: #e54b60;
+}
+
+.home-service-card--executive .home-service-card__list strong {
+  color: #f4f6fa;
+}
+
+.home-service-card__footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-top: auto;
+  padding: 11px 13px;
+  color: #536176;
+  background: #f0f2f5;
+  border-radius: 10px;
+}
+
+.home-service-card__footer p {
+  margin: 0;
+  font-size: .62rem;
+  line-height: 1.4;
+}
+
+.home-service-card__footer p strong {
+  font-weight: 700;
+}
+
+.home-service-card__footer a {
+  display: inline-flex;
+  flex: 0 0 auto;
+  align-items: center;
+  gap: 8px;
+  color: #263c59;
+  font-size: .66rem;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.home-service-card__footer a:hover {
+  color: #d72e45;
+}
+
+.home-service-card--executive .home-service-card__footer {
+  color: #d3dae4;
+  background: #2a3546;
+}
+
+.home-service-card--executive .home-service-card__footer p {
+  color: #d3dae4 !important;
+}
+
+.home-service-card--executive .home-service-card__footer a {
+  color: #f05266;
+}
+
+.home-service-card--executive .home-service-card__footer a:hover {
+  color: #ff8291;
+}
+
+.home-service-card__footer a:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 3px;
+}
+
+@media (max-width: 767.98px) {
+  .home-capability-grid {
+    grid-template-columns: 1fr !important;
+    gap: 18px !important;
+  }
+}
+
+@media (max-width: 575.98px) {
+  .home-capabilities .container {
+    width: min(100% - 32px, 560px);
+  }
+
+  .home-service-card__media {
+    height: 165px;
+  }
+
+  .home-service-card__body {
+    padding: 19px 18px 17px;
+  }
+
+  .home-service-card__footer {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+}

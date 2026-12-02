@@ -1,0 +1,143 @@
+/* ============================================================
+   IBHUNTER - ESTILOS COMUNES DEL SITIO (header + footer)
+   Se carga en TODAS las páginas, después de css/Nosotros/estilos.css.
+   El header y el footer viven en resources/views/partials/.
+   ============================================================ */
+
+/* ------------------------------------------------------------
+   1. NAVEGACIÓN: estado "activo" visible + detalles del header
+   ------------------------------------------------------------ */
+.ibg-nav a.active {
+  color: #e9546a !important;
+}
+
+.ibg-nav a.active::after {
+  width: 100%;
+}
+
+.ibg-nav a.active i {
+  opacity: 1;
+  color: #e9546a;
+}
+
+.ibg-nav a::after {
+  background: #e9546a;
+}
+
+.btn-header-cta {
+  box-shadow: 0 4px 14px rgba(0, 133, 176, 0.35);
+}
+
+/* ------------------------------------------------------------
+   6. FOOTER
+   ------------------------------------------------------------ */
+/* La franja superior pasa a degradado */
+.footer-premium {
+  position: relative;
+  border-top: none;
+}
+
+.footer-premium::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 4px;
+  background: linear-gradient(90deg, var(--ib-accent) 0%, var(--ib-cyan) 100%);
+}
+
+/* Corrige la fila inferior: el copyright quedaba corrido a la derecha
+   porque .footer-bottom es flex y contiene la línea + la fila */
+.footer-premium .footer-bottom {
+  display: block;
+  border-top: none;
+}
+
+.footer-copyright {
+  margin: 0;
+  font-size: 0.85rem;
+  color: #7f92a8 !important;
+}
+
+.footer-premium .footer-contact-link {
+  font-weight: 600;
+  transition: color 0.3s ease;
+}
+
+.footer-premium .footer-contact-link i {
+  display: inline-block;
+  transition: transform 0.3s ease;
+}
+
+.footer-premium .footer-contact-link:hover {
+  color: var(--ib-cyan) !important;
+  text-decoration: none;
+}
+
+.footer-premium .footer-contact-link:hover i {
+  transform: translateX(5px);
+}
+
+.footer-contact-list a {
+  transition: color 0.3s ease;
+}
+
+.footer-contact-list a:hover {
+  color: var(--ib-white) !important;
+  text-decoration: none;
+}
+
+/* Separador fino sobre la fila inferior del footer */
+.footer-premium .footer-bottom-line {
+  height: 1px;
+  margin-bottom: 22px;
+  background: rgba(255, 255, 255, 0.08);
+}
+
+/* ------------------------------------------------------------
+   ACCESIBILIDAD (foco visible)
+   ------------------------------------------------------------ */
+.ibg-nav a:focus-visible,
+.btn-header-cta:focus-visible,
+.ibg-social a:focus-visible,
+.ibg-mobile-btn:focus-visible,
+.mobile-menu-links a:focus-visible,
+.footer-premium a:focus-visible {
+  outline: 2px solid var(--ib-cyan);
+  outline-offset: 3px;
+}
+
+/* ------------------------------------------------------------
+   MENÚ MÓVIL: enlace de la página actual
+   ------------------------------------------------------------ */
+.mobile-menu-links a.active {
+  color: var(--ib-white);
+  background: rgba(0, 133, 176, 0.18);
+  box-shadow: inset 3px 0 0 var(--ib-cyan);
+}
+
+.mobile-menu-links a.active i {
+  color: var(--ib-cyan);
+}
+
+/* ------------------------------------------------------------
+   SEPARACIÓN BAJO EL HEADER FIJO (páginas interiores)
+   El header mide 87px (56px en pantallas de 576px o menos).
+   Cada página traía su propio padding-top calculado para su header
+   anterior; aquí se unifica. El index no lo usa: su hero va debajo
+   del header a propósito.
+   ------------------------------------------------------------ */
+:root {
+  --ibg-header-h: 87px;
+}
+
+@media (max-width: 576px) {
+  :root {
+    --ibg-header-h: 56px;
+  }
+}
+
+body[id$="-page"] {
+  padding-top: var(--ibg-header-h);
+}

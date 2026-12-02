@@ -1,0 +1,380 @@
+/* ==========================================================================
+   IBHUNTERS — INDEX (4 SECCIONES SECUENCIALES Y RESPONSIVE)
+   Escritorio: amplio y grande | Móvil: compacto y proporcionado
+   ========================================================================== */
+
+/* ==========================================================================
+   SECCIÓN 1: HERO
+   ========================================================================== */
+@media (max-width: 991.98px) {
+  #home-page #hero {
+    min-height: auto !important;
+  }
+
+  #home-page #hero .hero-carousel,
+  #home-page #hero .hero-carousel .carousel-inner,
+  #home-page #hero .hero-carousel .carousel-item,
+  #home-page #hero .hero-carousel .carousel-item img {
+    min-height: 100% !important;
+    height: 100% !important;
+  }
+
+  #home-page #hero .hero-container-modern {
+    width: min(100% - 36px, 100%) !important;
+    height: auto !important;
+    padding: 56px 0 52px !important;
+    justify-content: flex-start !important;
+  }
+
+  #home-page #hero .hero-content-modern {
+    margin-top: 0 !important;
+  }
+}
+
+@media (max-width: 575.98px) {
+  #home-page #hero {
+    min-height: auto !important;
+  }
+
+  #home-page #hero .hero-overlay-modern {
+    background: linear-gradient(
+      180deg,
+      rgba(248, 250, 252, 0.92) 0%,
+      rgba(248, 250, 252, 0.82) 60%,
+      rgba(241, 245, 249, 0.68) 100%
+    ) !important;
+  }
+
+  #home-page #hero .hero-grid-mark,
+  #home-page #hero .hero-scroll-cue,
+  #home-page #hero .carousel-control-prev,
+  #home-page #hero .carousel-control-next {
+    display: none !important;
+  }
+
+  #home-page #hero .hero-container-modern {
+    width: min(100% - 28px, 100%) !important;
+    height: auto !important;
+    padding: 28px 0 34px !important;
+    justify-content: flex-start !important;
+  }
+
+  #home-page #hero .hero-content-modern {
+    margin-top: 0 !important;
+    max-width: 100% !important;
+  }
+
+  #home-page #hero h1 {
+    font-size: 1.62rem !important;
+    line-height: 1.16 !important;
+    margin-bottom: 12px !important;
+  }
+
+  #home-page #hero .hero-content-modern > p {
+    font-size: 0.88rem !important;
+    line-height: 1.52 !important;
+    margin-bottom: 18px !important;
+  }
+
+  #home-page #hero .hero-buttons-modern {
+    flex-direction: column !important;
+    gap: 10px !important;
+    margin-top: 18px !important;
+  }
+
+  #home-page #hero .hero-buttons-modern a {
+    width: 100% !important;
+    justify-content: center !important;
+    padding: 11px 16px !important;
+    font-size: 0.84rem !important;
+  }
+
+  #home-page #hero .hero-kpis-modern {
+    display: grid !important;
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    gap: 10px !important;
+    margin-top: 22px !important;
+    padding-top: 0 !important;
+    border-top: 0 !important;
+  }
+
+  #home-page #hero .kpi-item,
+  #home-page #hero .kpi-item:nth-child(odd),
+  #home-page #hero .kpi-item:first-child {
+    min-width: 0 !important;
+    padding: 12px !important;
+    background: rgba(255, 255, 255, 0.88) !important;
+    backdrop-filter: blur(8px);
+    -webkit-backdrop-filter: blur(8px);
+    border: 1px solid rgba(255, 255, 255, 0.95) !important;
+    border-radius: 10px !important;
+    box-shadow: 0 6px 16px rgba(11, 32, 56, 0.08);
+  }
+
+  #home-page #hero .kpi-item strong {
+    display: block;
+    font-size: 1.22rem !important;
+    line-height: 1.15 !important;
+    white-space: nowrap;
+    margin-bottom: 3px;
+  }
+
+  #home-page #hero .kpi-item span {
+    display: block;
+    font-size: 0.66rem !important;
+    line-height: 1.3 !important;
+  }
+}
+
+/* ==========================================================================
+   SECCIÓN 2: NUESTRA ESENCIA OPERATIVA
+   ========================================================================== */
+#home-page #esencia-operativa {
+  padding: clamp(52px, 6.5vw, 92px) 0 !important;
+}
+
+#home-page #esencia-operativa .home-esencia-grid {
+  width: min(100% - 32px, 1280px);
+}
+
+#home-page #esencia-operativa h2 {
+  font-size: clamp(1.5rem, 3.1vw, 2.65rem) !important;
+  line-height: 1.12 !important;
+}
+
+/* Corrección de contraste dentro de la tarjeta oscura frente a engineering-system.css */
+#home-page #esencia-operativa aside h3 {
+  color: #ffffff !important;
+}
+
+#home-page #esencia-operativa aside .home-esencia-kicker {
+  color: #fb7185 !important;
+}
+
+#home-page #esencia-operativa aside .home-esencia-val--white {
+  color: #ffffff !important;
+}
+
+#home-page #esencia-operativa aside .home-esencia-val--rose {
+  color: #fb7185 !important;
+}
+
+#home-page #esencia-operativa aside .home-esencia-muted {
+  color: #cbd5e1 !important;
+}
+
+#home-page #esencia-operativa aside .home-esencia-subtle {
+  color: #94a3b8 !important;
+}
+
+#home-page #esencia-operativa aside .home-esencia-rose-sm {
+  color: #fda4af !important;
+}
+
+@media (max-width: 575.98px) {
+  #home-page #esencia-operativa {
+    padding: 36px 0 !important;
+  }
+
+  #home-page #esencia-operativa .home-esencia-grid {
+    width: min(100% - 24px, 100%);
+    gap: 24px !important;
+    padding-left: 0 !important;
+    padding-right: 0 !important;
+  }
+
+  #home-page #esencia-operativa h2 {
+    font-size: 1.42rem !important;
+    margin-bottom: 12px !important;
+  }
+
+  #home-page #esencia-operativa .home-esencia-lead {
+    font-size: 0.86rem !important;
+    line-height: 1.55 !important;
+    margin-bottom: 10px !important;
+  }
+
+  #home-page #esencia-operativa .home-esencia-sub {
+    font-size: 0.82rem !important;
+    line-height: 1.5 !important;
+    margin-bottom: 16px !important;
+  }
+
+  #home-page #esencia-operativa .home-esencia-feature {
+    padding: 12px !important;
+  }
+
+  #home-page #esencia-operativa .home-esencia-feature h3 {
+    font-size: 0.84rem !important;
+  }
+
+  #home-page #esencia-operativa .home-esencia-feature p {
+    font-size: 0.76rem !important;
+    line-height: 1.42 !important;
+  }
+
+  #home-page #esencia-operativa aside {
+    padding: 18px 14px !important;
+    border-radius: 14px !important;
+  }
+
+  #home-page #esencia-operativa aside h3 {
+    font-size: 1.08rem !important;
+    margin-bottom: 14px !important;
+  }
+
+  #home-page #esencia-operativa aside .home-esencia-row {
+    padding: 12px !important;
+    gap: 10px !important;
+  }
+
+  #home-page #esencia-operativa aside .home-esencia-val--white,
+  #home-page #esencia-operativa aside .home-esencia-val--rose {
+    font-size: 1.2rem !important;
+  }
+
+  #home-page #esencia-operativa aside .home-esencia-bars {
+    height: 26px !important;
+  }
+
+  #home-page #esencia-operativa aside .home-esencia-bars span {
+    width: 7px !important;
+  }
+}
+
+/* ==========================================================================
+   SECCIÓN 3: RESPALDO OPERATIVO DE GRUPO IBCORP
+   ========================================================================== */
+@media (hover: hover) and (prefers-reduced-motion: no-preference) {
+  #home-page #respaldo-ibcorp article:hover .animate-pulse-fade-in {
+    animation: home-pulse-fade-in .7s ease-out;
+  }
+
+  #home-page #respaldo-ibcorp .home-support-feature.animate-pop:hover,
+  #home-page #esencia-operativa .home-esencia-feature.animate-pop:hover {
+    animation: home-card-pop .4s cubic-bezier(.2, .8, .2, 1);
+  }
+}
+
+@keyframes home-pulse-fade-in {
+  0% {
+    opacity: .7;
+    transform: scale(1);
+  }
+  55% {
+    opacity: .88;
+    transform: scale(1.035);
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+@keyframes home-card-pop {
+  0% {
+    transform: scale(.97);
+  }
+  55% {
+    transform: scale(1.04);
+  }
+  100% {
+    transform: scale(1);
+  }
+}
+
+@media (max-width: 575.98px) {
+  #home-page #respaldo-ibcorp {
+    padding: 32px 12px !important;
+  }
+
+  #home-page #respaldo-ibcorp > div {
+    padding: 16px !important;
+    border-radius: 18px !important;
+    gap: 20px !important;
+  }
+
+  #home-page #respaldo-ibcorp article {
+    min-height: 210px !important;
+    padding: 12px !important;
+  }
+
+  #home-page #respaldo-ibcorp h2 {
+    font-size: 1.4rem !important;
+    margin-bottom: 12px !important;
+  }
+
+  #home-page #respaldo-ibcorp .home-respaldo-desc {
+    font-size: 0.85rem !important;
+    line-height: 1.55 !important;
+    margin-bottom: 16px !important;
+  }
+}
+
+/* ==========================================================================
+   SECCIÓN 4: DOS LÍNEAS DE ACCIÓN ESPECIALIZADA
+   ========================================================================== */
+#home-page #lineas-accion .home-capabilities-heading {
+  display: flex !important;
+  width: 100%;
+  flex-direction: column !important;
+  align-items: center !important;
+  justify-content: center;
+  gap: 0 !important;
+  margin-right: auto;
+  margin-left: auto;
+  text-align: center !important;
+}
+
+#home-page #lineas-accion .home-capabilities-kicker,
+#home-page #lineas-accion .home-capabilities-heading h2,
+#home-page #lineas-accion .home-capabilities-intro {
+  width: 100%;
+  text-align: center !important;
+}
+
+#home-page #lineas-accion .home-capabilities-heading h2 {
+  margin-right: auto !important;
+  margin-left: auto !important;
+}
+
+#home-page #lineas-accion .home-capabilities-intro {
+  margin-right: auto !important;
+  margin-left: auto !important;
+}
+
+@media (max-width: 575.98px) {
+  #home-page #lineas-accion {
+    padding: 38px 0 46px !important;
+  }
+
+  #home-page #lineas-accion .home-capabilities-heading {
+    margin-bottom: 22px !important;
+  }
+
+  #home-page #lineas-accion .home-capabilities-heading h2 {
+    font-size: 1.42rem !important;
+  }
+
+  #home-page #lineas-accion .home-capabilities-intro {
+    font-size: 0.84rem !important;
+    line-height: 1.5 !important;
+  }
+
+  #home-page #lineas-accion .home-service-card__media {
+    height: auto !important;
+    aspect-ratio: 3.3 / 1;
+  }
+
+  #home-page #lineas-accion .home-service-card__body {
+    padding: 16px 15px 15px !important;
+  }
+
+  #home-page #lineas-accion .home-service-card h3 {
+    font-size: 1.05rem !important;
+  }
+
+  #home-page #lineas-accion .home-service-card__description {
+    font-size: 0.78rem !important;
+  }
+}

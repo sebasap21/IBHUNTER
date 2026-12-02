@@ -1,0 +1,209 @@
+/* ============================================================
+   IBHUNTER - MEJORAS VISUALES DEL INDEX
+   Se carga DESPUÉS de css/Nosotros/estilos.css y solo en el index.
+   (Header y footer: ver css/sitio-comun.css)
+   Para revertir: quitar el <link> de index-mejoras.css en la vista.
+   ============================================================ */
+
+/* ------------------------------------------------------------
+   2. HERO: capas de contraste (más profundidad y legibilidad)
+   ------------------------------------------------------------ */
+.hero-overlay-modern {
+  background:
+    linear-gradient(0deg, rgba(7, 30, 64, 0.85) 0%, rgba(7, 30, 64, 0) 38%),
+    linear-gradient(180deg, rgba(7, 30, 64, 0.55) 0%, rgba(7, 30, 64, 0) 22%),
+    linear-gradient(90deg, rgba(7, 30, 64, 0.95) 0%, rgba(7, 30, 64, 0.7) 45%, rgba(7, 30, 64, 0.1) 100%);
+}
+
+/* Etiqueta superior en formato "pill" */
+.hero-tag {
+  width: fit-content;
+  padding: 7px 16px 7px 14px;
+  border-radius: 50px;
+  background: rgba(0, 133, 176, 0.18);
+  border: 1px solid rgba(64, 224, 208, 0.28);
+  backdrop-filter: blur(6px);
+  -webkit-backdrop-filter: blur(6px);
+}
+
+.tag-line {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background-color: var(--ib-cyan);
+  box-shadow: 0 0 0 0 rgba(64, 224, 208, 0.6);
+  animation: ibPulse 2.4s ease-out infinite;
+}
+
+/* Título: sombra suave + palabras clave destacadas */
+.hero-content-modern h1 {
+  text-shadow: 0 2px 24px rgba(0, 0, 0, 0.35);
+}
+
+.hero-highlight {
+  color: #5fd3e8; /* respaldo si el navegador no soporta background-clip */
+  background: linear-gradient(90deg, #7ddcf2 0%, var(--ib-cyan) 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.hero-content-modern p {
+  max-width: 560px;
+}
+
+/* ------------------------------------------------------------
+   3. BOTONES: sombra, elevación y flecha que se desplaza
+   ------------------------------------------------------------ */
+.btn-modern-primary {
+  box-shadow: 0 8px 22px rgba(0, 133, 176, 0.35);
+}
+
+.btn-modern-primary:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 12px 28px rgba(0, 133, 176, 0.45);
+}
+
+.btn-modern-primary i {
+  transition: transform 0.3s ease;
+}
+
+.btn-modern-primary:hover i {
+  transform: translateX(5px);
+}
+
+.btn-modern-secondary {
+  background: rgba(255, 255, 255, 0.06);
+  backdrop-filter: blur(6px);
+  -webkit-backdrop-filter: blur(6px);
+}
+
+.btn-modern-secondary:hover {
+  transform: translateY(-2px);
+}
+
+/* ------------------------------------------------------------
+   4. KPIs: cuadrícula pareja con separadores
+   ------------------------------------------------------------ */
+.hero-kpis-modern {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 0;
+  padding-top: 28px;
+  border-top: 1px solid rgba(255, 255, 255, 0.18);
+}
+
+.kpi-item {
+  width: auto; /* anula el width: calc(50% - 10px) de estilos.css en móvil */
+  padding: 0 20px;
+  border-left: 1px solid rgba(255, 255, 255, 0.12);
+}
+
+.kpi-item:first-child {
+  padding-left: 0;
+  border-left: none;
+}
+
+.kpi-item strong {
+  font-size: 1.7rem;
+  letter-spacing: 0;
+  padding-right: 4px; /* evita que background-clip recorte el último carácter */
+  background: linear-gradient(180deg, #ffffff 30%, #a9dff0 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.kpi-item span {
+  font-size: 0.7rem;
+  line-height: 1.4;
+  color: #b4c4d6;
+}
+
+/* ------------------------------------------------------------
+   5. CONTROLES DEL CARRUSEL
+   ------------------------------------------------------------ */
+.control-arrow {
+  background: rgba(7, 30, 64, 0.35);
+  backdrop-filter: blur(6px);
+  -webkit-backdrop-filter: blur(6px);
+}
+
+.control-arrow:hover {
+  background-color: var(--ib-accent);
+  border-color: var(--ib-accent);
+}
+
+.scroll-down-arrow i {
+  animation: ibBounce 2s ease-in-out infinite;
+}
+
+/* ------------------------------------------------------------
+   7. ACCESIBILIDAD
+   ------------------------------------------------------------ */
+.btn-modern-primary:focus-visible,
+.btn-modern-secondary:focus-visible,
+.control-arrow:focus-visible {
+  outline: 2px solid var(--ib-cyan);
+  outline-offset: 3px;
+}
+
+/* ------------------------------------------------------------
+   8. ANIMACIONES
+   ------------------------------------------------------------ */
+@keyframes ibPulse {
+  0%   { box-shadow: 0 0 0 0 rgba(64, 224, 208, 0.55); }
+  70%  { box-shadow: 0 0 0 9px rgba(64, 224, 208, 0); }
+  100% { box-shadow: 0 0 0 0 rgba(64, 224, 208, 0); }
+}
+
+@keyframes ibBounce {
+  0%, 100% { transform: translateY(0); }
+  50%      { transform: translateY(4px); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .tag-line,
+  .scroll-down-arrow i,
+  .hero-carousel .carousel-item img {
+    animation: none !important;
+  }
+}
+
+/* ------------------------------------------------------------
+   9. RESPONSIVE
+   ------------------------------------------------------------ */
+@media (max-width: 768px) {
+  /* En móvil el texto ocupa todo el ancho: el degradado pasa a vertical
+     para que los KPIs de la derecha no se pierdan sobre la foto */
+  .hero-overlay-modern {
+    background:
+      linear-gradient(180deg,
+        rgba(7, 30, 64, 0.90) 0%,
+        rgba(7, 30, 64, 0.84) 55%,
+        rgba(7, 30, 64, 0.96) 100%);
+  }
+
+  .hero-kpis-modern {
+    grid-template-columns: repeat(2, 1fr);
+    row-gap: 22px;
+    padding-top: 24px;
+  }
+
+  .kpi-item,
+  .kpi-item:first-child {
+    width: auto;
+    padding: 0 0 0 16px;
+    border-left: 1px solid rgba(255, 255, 255, 0.14);
+  }
+
+  .kpi-item:nth-child(odd) {
+    padding-left: 0;
+    border-left: none;
+  }
+
+  .kpi-item strong {
+    font-size: 1.5rem;
+  }
+}
+

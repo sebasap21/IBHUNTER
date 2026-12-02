@@ -1,0 +1,455 @@
+#nosotros-page .nosotros-directiva-section {
+  padding: clamp(56px, 6.2vw, 88px) 0 !important;
+  color: #172436;
+  background: #f5f7fa !important;
+}
+
+#nosotros-page .nosotros-directiva-layout {
+  display: grid;
+  width: min(calc(100% - 48px), 1320px);
+  margin: 0 auto;
+  grid-template-columns: minmax(0, .95fr) minmax(0, 1.2fr);
+  align-items: center;
+  gap: clamp(32px, 4.5vw, 64px);
+}
+
+#nosotros-page .nosotros-directiva-copy {
+  min-width: 0;
+}
+
+#nosotros-page .nosotros-directiva-kicker {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  margin: 0 0 16px;
+  color: #d72e45;
+  font-size: .78rem;
+  font-weight: 700;
+  letter-spacing: .1em;
+  line-height: 1.4;
+  text-transform: uppercase;
+}
+
+#nosotros-page .nosotros-directiva-kicker span {
+  width: 5px;
+  height: 5px;
+  background: #d72e45;
+  border-radius: 50%;
+}
+
+#nosotros-page .nosotros-directiva-copy h2 {
+  max-width: 560px;
+  margin: 0 0 18px !important;
+  color: #111f31 !important;
+  font-family: "Space Grotesk", "DM Sans", sans-serif;
+  font-size: clamp(2rem, 3.2vw, 2.8rem) !important;
+  font-weight: 600 !important;
+  letter-spacing: -.035em;
+  line-height: 1.13;
+}
+
+#nosotros-page .nosotros-directiva-description {
+  margin: 0;
+  color: #516078 !important;
+  font-size: clamp(.95rem, 1vw, 1.08rem) !important;
+  line-height: 1.68 !important;
+}
+
+#nosotros-page .nosotros-directiva-callout {
+  margin-top: 22px;
+  padding: 18px 20px;
+  background: #edf0f4;
+  border-radius: 12px;
+}
+
+#nosotros-page .nosotros-directiva-callout h3 {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin: 0 0 7px !important;
+  color: #20324b !important;
+  font-size: .88rem !important;
+  font-weight: 700 !important;
+  line-height: 1.35;
+}
+
+#nosotros-page .nosotros-directiva-callout h3 i {
+  color: #df3b50;
+  font-size: .8rem;
+}
+
+#nosotros-page .nosotros-directiva-callout p {
+  margin: 0;
+  color: #627087 !important;
+  font-size: .83rem !important;
+  line-height: 1.6 !important;
+}
+
+#nosotros-page .nosotros-directiva-grid {
+  display: grid;
+  min-width: 0;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+}
+
+#nosotros-page .nosotros-directiva-card {
+  position: relative;
+  min-width: 0;
+  min-height: 190px;
+  padding: 24px 23px 20px;
+  overflow: hidden;
+  background: #fff;
+  border: 1px solid #edf0f4;
+  border-radius: 11px;
+  transition: background-color .25s ease, border-color .25s ease, box-shadow .25s ease;
+}
+
+#nosotros-page .nosotros-directiva-card:first-child::after {
+  position: absolute;
+  top: -34px;
+  right: -17px;
+  width: 62px;
+  height: 62px;
+  background: #f1f3f6;
+  border-radius: 50%;
+  content: "";
+}
+
+#nosotros-page .nosotros-directiva-icon {
+  position: relative;
+  z-index: 1;
+  display: grid;
+  width: 34px;
+  height: 34px;
+  margin-bottom: 12px;
+  place-items: center;
+  color: #fff;
+  border-radius: 7px;
+  font-size: .9rem;
+  transition: color .25s ease, background-color .25s ease;
+}
+
+#nosotros-page .nosotros-directiva-icon--dark {
+  background: #111e30;
+}
+
+#nosotros-page .nosotros-directiva-icon--red {
+  background: #e44d64;
+}
+
+#nosotros-page .nosotros-directiva-icon--blue {
+  color: #12243a;
+  background: #cfe0ff;
+}
+
+#nosotros-page .nosotros-directiva-icon--gray {
+  color: #24354b;
+  background: #e8ebef;
+}
+
+#nosotros-page .nosotros-directiva-card h3 {
+  margin: 0 0 3px !important;
+  color: #162438 !important;
+  font-size: .98rem !important;
+  font-weight: 600 !important;
+  letter-spacing: -.015em;
+  line-height: 1.25;
+  transition: color .25s ease;
+}
+
+#nosotros-page .nosotros-directiva-card p {
+  margin: 0;
+  color: #66748a !important;
+  font-size: .82rem !important;
+  line-height: 1.6 !important;
+  transition: color .25s ease;
+}
+
+@media (hover: hover) {
+  #nosotros-page .nosotros-directiva-card.animate-pop:hover {
+    background: #111e30;
+    border-color: #111e30;
+    box-shadow: 0 16px 34px rgba(17, 30, 48, .2);
+  }
+
+  #nosotros-page .nosotros-directiva-card.animate-pop:hover h3 {
+    color: #f7f8fb !important;
+  }
+
+  #nosotros-page .nosotros-directiva-card.animate-pop:hover p {
+    color: #c4cede !important;
+  }
+
+  #nosotros-page .nosotros-directiva-card.animate-pop:hover .nosotros-directiva-icon {
+    color: #fff;
+    background: #e44d64;
+  }
+
+  #nosotros-page .nosotros-directiva-card.animate-pop:first-child:hover::after {
+    background: rgba(255, 255, 255, .08);
+  }
+}
+
+@media (hover: hover) and (prefers-reduced-motion: no-preference) {
+  #nosotros-page .nosotros-directiva-card.animate-pop:hover {
+    animation: nosotros-directiva-pop .4s cubic-bezier(.2, .8, .2, 1);
+  }
+
+  #nosotros-page .nosotros-respaldo-media.animate-pop:hover,
+  #nosotros-page .nosotros-respaldo-card.animate-pop:hover {
+    animation: nosotros-directiva-pop .4s cubic-bezier(.2, .8, .2, 1);
+  }
+}
+
+@keyframes nosotros-directiva-pop {
+  0% {
+    transform: scale(.97);
+  }
+  55% {
+    transform: scale(1.04);
+  }
+  100% {
+    transform: scale(1);
+  }
+}
+
+@media (max-width: 760px) {
+  #nosotros-page .nosotros-directiva-section {
+    padding: 44px 0 !important;
+  }
+
+  #nosotros-page .nosotros-directiva-layout {
+    grid-template-columns: 1fr;
+    gap: 22px;
+  }
+
+  #nosotros-page .nosotros-directiva-copy h2 {
+    max-width: 600px;
+    font-size: clamp(1.65rem, 6vw, 2rem) !important;
+  }
+
+  #nosotros-page .nosotros-directiva-description {
+    font-size: .9rem !important;
+  }
+
+  #nosotros-page .nosotros-directiva-callout {
+    margin-top: 18px;
+    padding: 16px;
+  }
+
+  #nosotros-page .nosotros-directiva-grid {
+    gap: 12px;
+  }
+
+  #nosotros-page .nosotros-directiva-card {
+    min-height: 160px;
+    padding: 20px 18px 18px;
+  }
+
+  #nosotros-page .nosotros-directiva-card h3 {
+    font-size: .9rem !important;
+  }
+
+  #nosotros-page .nosotros-directiva-card p {
+    font-size: .76rem !important;
+  }
+}
+
+@media (max-width: 480px) {
+  #nosotros-page .nosotros-directiva-grid {
+    grid-template-columns: 1fr;
+  }
+
+  #nosotros-page .nosotros-directiva-card {
+    min-height: 0;
+    padding: 20px;
+  }
+
+  #nosotros-page .nosotros-directiva-callout h3 {
+    font-size: .82rem !important;
+  }
+
+  #nosotros-page .nosotros-directiva-callout p,
+  #nosotros-page .nosotros-directiva-card p {
+    font-size: .82rem !important;
+  }
+}
+
+#nosotros-page .nosotros-respaldo-section {
+  padding: clamp(56px, 6.2vw, 88px) 0 !important;
+  background: #f6f7f9 !important;
+}
+
+#nosotros-page .nosotros-respaldo-layout {
+  display: grid;
+  width: min(calc(100% - 48px), 1320px);
+  margin: 0 auto;
+  grid-template-columns: minmax(0, .95fr) minmax(0, 1.05fr);
+  align-items: stretch;
+  gap: clamp(32px, 4.5vw, 64px);
+}
+
+#nosotros-page .nosotros-respaldo-media {
+  min-height: 360px;
+  margin: 0;
+  overflow: hidden;
+  background: #eef1f4;
+  border: 4px solid #e64a58;
+  border-radius: 6px;
+}
+
+#nosotros-page .nosotros-respaldo-media img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+}
+
+#nosotros-page .nosotros-respaldo-copy {
+  display: flex;
+  min-width: 0;
+  flex-direction: column;
+  justify-content: center;
+  padding: 8px 0;
+}
+
+#nosotros-page .nosotros-respaldo-kicker {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  margin: 0 0 12px;
+  color: #d72e45;
+  font-size: .78rem;
+  font-weight: 700;
+  letter-spacing: .08em;
+  text-transform: uppercase;
+}
+
+#nosotros-page .nosotros-respaldo-kicker i {
+  font-size: .84rem;
+}
+
+#nosotros-page .nosotros-respaldo-copy h2 {
+  max-width: 640px;
+  margin: 0 0 16px !important;
+  color: #152438 !important;
+  font-family: "Space Grotesk", "DM Sans", sans-serif;
+  font-size: clamp(2rem, 3.2vw, 2.7rem) !important;
+  font-weight: 600 !important;
+  letter-spacing: -.035em;
+  line-height: 1.12;
+}
+
+#nosotros-page .nosotros-respaldo-description {
+  max-width: 680px;
+  margin: 0 0 18px;
+  color: #5d6a7d !important;
+  font-size: clamp(.95rem, 1vw, 1.08rem) !important;
+  line-height: 1.68 !important;
+}
+
+#nosotros-page .nosotros-respaldo-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+}
+
+#nosotros-page .nosotros-respaldo-card {
+  display: flex;
+  min-width: 0;
+  align-items: flex-start;
+  gap: 12px;
+  padding: 18px 16px;
+  background: #fff;
+  border-radius: 7px;
+  box-shadow: 0 5px 14px rgba(21, 36, 56, .035);
+}
+
+#nosotros-page .nosotros-respaldo-icon {
+  display: grid;
+  width: 32px;
+  height: 32px;
+  flex: 0 0 32px;
+  place-items: center;
+  color: #d72e45;
+  background: #fbecef;
+  border-radius: 5px;
+  font-size: .82rem;
+}
+
+#nosotros-page .nosotros-respaldo-card h3 {
+  margin: 0 0 3px !important;
+  color: #1d2e43 !important;
+  font-size: .9rem !important;
+  font-weight: 700 !important;
+  line-height: 1.25;
+}
+
+#nosotros-page .nosotros-respaldo-card p {
+  margin: 0;
+  color: #68758a !important;
+  font-size: .78rem !important;
+  line-height: 1.55 !important;
+}
+
+@media (max-width: 760px) {
+  #nosotros-page .nosotros-respaldo-section {
+    padding: 44px 0 !important;
+  }
+
+  #nosotros-page .nosotros-respaldo-layout {
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
+
+  #nosotros-page .nosotros-respaldo-media {
+    min-height: 280px;
+  }
+
+  #nosotros-page .nosotros-respaldo-copy h2 {
+    font-size: clamp(1.65rem, 6vw, 2.1rem) !important;
+  }
+
+  #nosotros-page .nosotros-respaldo-description {
+    font-size: .9rem !important;
+  }
+
+  #nosotros-page .nosotros-respaldo-card {
+    padding: 16px 14px;
+  }
+
+  #nosotros-page .nosotros-respaldo-card h3 {
+    font-size: .84rem !important;
+  }
+
+  #nosotros-page .nosotros-respaldo-card p {
+    font-size: .72rem !important;
+  }
+}
+
+@media (max-width: 480px) {
+  #nosotros-page .nosotros-respaldo-grid {
+    grid-template-columns: 1fr;
+  }
+
+  #nosotros-page .nosotros-respaldo-media {
+    min-height: 210px;
+  }
+
+  #nosotros-page .nosotros-respaldo-grid {
+    gap: 10px;
+  }
+
+  #nosotros-page .nosotros-respaldo-card {
+    padding: 17px;
+  }
+
+  #nosotros-page .nosotros-respaldo-card h3 {
+    font-size: .92rem !important;
+  }
+
+  #nosotros-page .nosotros-respaldo-card p {
+    font-size: .8rem !important;
+  }
+}

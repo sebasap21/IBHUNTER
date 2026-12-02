@@ -1,0 +1,567 @@
+/* ib-esencia.css – Estilos para la sección "NUESTRA ESENCIA"
+   ----------------------------------------------------------- */
+:root {
+  /* Variables de fondo y olas generativas (NUESTRA ESENCIA) */
+  --ib-bg: #050b14;               /* Base casi negra */
+  --ib-red: #d62530;              /* Rojo de la T del logo */
+  --ib-blue: #1b3a6b;             /* Azul profundo */
+  --ib-burgundy: #8a2a4a;         /* Borgoña */
+
+  /* Textos sobre fondo oscuro en NUESTRA ESENCIA */
+  --ib-title: #ffffff;            /* Título blanco */
+  --ib-anim-word: #ff6b73;        /* Palabra animada "rompe los paradigmas" */
+  --ib-badge-bg: rgba(255, 255, 255, 0.08);
+  --ib-badge-border: rgba(255, 255, 255, 0.2);
+  --ib-badge-text: #f2f0ea;       /* Etiqueta NUESTRA ESENCIA */
+  --ib-divider: #d62530;          /* Divisor */
+
+  /* Tarjetas pastel */
+  --ib-01: #f2f0ea;               /* azul acero */
+  --ib-02: #f2f0ea;               /* arena */
+  --ib-03: #f2f0ea;               /* coral suave */
+  --ib-text: #081525;             /* tinta principal */
+  --ib-highlight: #c4202b;        /* palabras animadas */
+}
+
+/* =====================================================================
+   SECCIÓN NUESTRA ESENCIA — Fondo oscuro con SVG generativo
+   ===================================================================== */
+
+/* Sección: fondo oscuro, sin franja blanca arriba */
+#nosotros-page #nosotros-esencia.nosotros-essence-section,
+#nosotros-page #nosotros-respaldo.nosotros-backing-section {
+  position: relative !important;
+  overflow: hidden !important;
+  isolation: isolate !important;
+  background: var(--ib-bg) !important;
+  background-color: var(--ib-bg) !important;
+  padding: clamp(48px, 6vw, 76px) 0 !important;
+  margin-top: 0 !important;
+  border: none !important;
+}
+
+/* Transición suave arriba: fundirse con la sección anterior (oscura #080a14) */
+#nosotros-page #nosotros-esencia.nosotros-essence-section::before {
+  content: "" !important;
+  display: block !important;
+  position: absolute !important;
+  top: 0 !important;
+  left: 0 !important;
+  right: 0 !important;
+  height: 90px !important;
+  background: linear-gradient(180deg, #080a14 0%, rgba(5, 11, 20, 0) 100%) !important;
+  pointer-events: none !important;
+  z-index: 1 !important;
+}
+
+/* Evitar la franja blanca al final de la sección */
+#nosotros-page #nosotros-esencia.nosotros-essence-section::after {
+  display: none !important;
+}
+
+/* SVG de fondo generativo */
+.esencia-bg-svg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  z-index: 0;
+}
+
+/* Contenido de la sección por encima del SVG y pseudo-elementos */
+#nosotros-page #nosotros-esencia > .container {
+  position: relative !important;
+  z-index: 2 !important;
+}
+
+/* =====================================================================
+   TEXTOS SOBRE FONDO OSCURO
+   ===================================================================== */
+
+/* Badge "NUESTRA ESENCIA" — fondo semi-transparente sobre oscuro */
+#nosotros-page #nosotros-esencia .esencia-wrapper .section-badge {
+  background: var(--ib-badge-bg) !important;
+  border: 1px solid var(--ib-badge-border) !important;
+  color: var(--ib-badge-text) !important;
+  box-shadow: none !important;
+}
+#nosotros-page #nosotros-esencia .esencia-wrapper .section-badge i {
+  color: rgba(255,255,255,.6) !important;
+}
+
+/* Título blanco */
+#nosotros-page #nosotros-esencia .esencia-wrapper h2 {
+  color: var(--ib-title) !important;
+}
+#nosotros-page #nosotros-esencia .esencia-wrapper h2 .esencia-blur-word {
+  color: var(--ib-title) !important;
+}
+
+/* Palabra animada "rompe los paradigmas" en rosa suave */
+#nosotros-page #nosotros-esencia .esencia-wrapper h2 .palabra-animada,
+#nosotros-page #nosotros-esencia .esencia-wrapper h2 .palabra-animada .esencia-blur-word {
+  color: var(--ib-anim-word) !important;
+  text-decoration: none !important;
+}
+
+/* Divisor rojo */
+#nosotros-page #nosotros-esencia .section-divider {
+  background: var(--ib-divider) !important;
+}
+
+/* =====================================================================
+   TARJETAS — Colores pastel y layout compacto compartido
+   ===================================================================== */
+
+/* Base de tarjeta */
+#nosotros-page #nosotros-esencia .esencia-card {
+  border-radius: 28px !important;
+  min-height: 0 !important;
+  padding: 20px !important;
+  position: relative !important;
+  overflow: hidden !important;
+  border: none !important;
+  border-left: none !important;
+  box-shadow: 0 10px 30px rgba(8,21,37,.12) !important;
+  transition: transform .3s ease, box-shadow .3s ease;
+}
+#nosotros-page #nosotros-esencia .esencia-card::before {
+  display: none !important;
+}
+
+#nosotros-page #nosotros-esencia .esencia-card:hover {
+  transform: translateY(-6px) !important;
+  box-shadow: 0 14px 38px rgba(8,21,37,.18) !important;
+}
+
+/* Colores pastel de cada tarjeta */
+#nosotros-page #nosotros-esencia .esencia-wrapper > .row.mt-3 > div:nth-child(1) .esencia-card {
+  background-color: var(--ib-01) !important;
+  background: var(--ib-01) !important;
+}
+#nosotros-page #nosotros-esencia .esencia-wrapper > .row.mt-3 > div:nth-child(2) .esencia-card {
+  background-color: var(--ib-02) !important;
+  background: var(--ib-02) !important;
+}
+#nosotros-page #nosotros-esencia .esencia-wrapper > .row.mt-3 > div:nth-child(3) .esencia-card {
+  background-color: var(--ib-03) !important;
+  background: var(--ib-03) !important;
+}
+
+/* Número de tarjeta */
+#nosotros-page #nosotros-esencia .esencia-card-number {
+  position: absolute;
+  top: 1.2rem;
+  left: 1.2rem;
+  width: 46px;
+  height: 46px;
+  background: #fff;
+  color: var(--ib-text);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+  font-size: 1rem;
+  z-index: 2;
+}
+
+/* Textos en tarjetas: oscuros (sobre fondo pastel) */
+#nosotros-page #nosotros-esencia .esencia-card h3 {
+  color: var(--ib-text) !important;
+  font-weight: 700 !important;
+  font-size: 1.3rem !important;
+  margin-top: 0.35rem !important;
+  margin-bottom: 0.5rem !important;
+}
+#nosotros-page #nosotros-esencia .esencia-card p {
+  color: rgba(8,21,37,.8) !important;
+  font-size: .9rem !important;
+  line-height: 1.5 !important;
+}
+#nosotros-page #nosotros-esencia .esencia-card .palabra-animada {
+  color: var(--ib-highlight) !important;
+  text-decoration: underline;
+  text-decoration-color: var(--ib-highlight);
+  text-underline-offset: 2px;
+}
+
+/* Icono vacío – ocultar */
+#nosotros-page #nosotros-esencia .esencia-card-icon { display: none !important; }
+
+/* Las tres tarjetas comparten imagen centrada arriba y texto debajo. */
+#nosotros-page #nosotros-esencia .esencia-card-content {
+  display: flex !important;
+  flex-direction: column !important;
+  align-items: center !important;
+}
+
+#nosotros-page #nosotros-esencia .esencia-card-header {
+  display: contents !important;
+}
+
+#nosotros-page #nosotros-esencia .esencia-card-picture {
+  display: block;
+  float: none !important;
+  width: 100% !important;
+  max-width: 100% !important;
+  height: 150px !important;
+  margin: 0 0 0.5rem !important;
+  overflow: hidden;
+  border-radius: 14px !important;
+  clip-path: none !important;
+  order: -1;
+}
+
+#nosotros-page #nosotros-esencia .esencia-card-picture img {
+  display: block;
+  width: 100% !important;
+  height: 150px !important;
+  max-height: 150px !important;
+  object-fit: cover !important;
+  object-position: center !important;
+  border-radius: 14px !important;
+}
+
+#nosotros-page #nosotros-esencia .esencia-card h3 {
+  width: 100%;
+  text-align: left;
+}
+
+#nosotros-page #nosotros-esencia .esencia-card p {
+  width: 100%;
+  text-align: left;
+}
+
+/* Imágenes dentro de las tarjetas: transición en hover */
+#nosotros-page #nosotros-esencia .esencia-card-picture img {
+  transition: transform .3s ease;
+}
+#nosotros-page #nosotros-esencia .esencia-card:hover .esencia-card-picture img {
+  transform: scale(1.06);
+}
+
+/* Grid de tarjetas */
+#nosotros-page #nosotros-esencia .esencia-wrapper > .row.mt-3 {
+  display: grid !important;
+  grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
+  gap: 18px !important;
+  margin-top: 25px !important;
+}
+#nosotros-page #nosotros-esencia .esencia-wrapper > .row.mt-3 > [class*="col-"] {
+  width: auto !important;
+  max-width: none !important;
+  margin: 0 !important;
+  padding: 0 !important;
+}
+
+/* Reduce motion */
+@media (prefers-reduced-motion: reduce) {
+  #nosotros-page #nosotros-esencia .esencia-card,
+  #nosotros-page #nosotros-esencia .esencia-card:hover {
+    transform: none !important;
+    transition: none !important;
+  }
+  #nosotros-page #nosotros-esencia .esencia-card-picture img {
+    transform: none !important;
+  }
+}
+
+/* =====================================================================
+   RESPONSIVE MÓVIL
+   ===================================================================== */
+@media (max-width: 767.98px) {
+  #nosotros-page #nosotros-esencia .esencia-wrapper > .row.mt-3 {
+    grid-template-columns: 1fr !important;
+    gap: 14px !important;
+  }
+
+  #nosotros-page #nosotros-esencia .esencia-card {
+    min-height: auto !important;
+    padding: 20px !important;
+  }
+
+  /* En móvil todas las tarjetas: imagen centrada arriba, texto abajo */
+  #nosotros-page #nosotros-esencia .esencia-card-content {
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: center !important;
+  }
+
+  #nosotros-page #nosotros-esencia .esencia-card-picture {
+    float: none !important;
+    width: 100% !important;
+    max-width: 100% !important;
+    height: auto !important;
+    max-height: 200px;
+    margin: 0 0 1rem 0 !important;
+    clip-path: none !important;
+    border-radius: 16px !important;
+    order: -1;
+  }
+
+  #nosotros-page #nosotros-esencia .esencia-card-picture img {
+    max-height: 200px;
+    object-fit: cover !important;
+    object-position: center !important;
+    border-radius: 16px !important;
+  }
+}
+
+/* =====================================================================
+   RESPALDO — respaldo institucional y conocimiento del negocio
+   ===================================================================== */
+#nosotros-page #nosotros-respaldo.nosotros-backing-section {
+  padding: clamp(60px, 7vw, 80px) 0 !important;
+  background: #0f172a !important;
+  background-color: #0f172a !important;
+}
+
+#nosotros-page #nosotros-respaldo > .container {
+  position: relative !important;
+  z-index: 2 !important;
+}
+
+#nosotros-page #nosotros-respaldo .ventaja-wrapper {
+  padding: clamp(32px, 4vw, 48px) clamp(24px, 3.5vw, 40px) !important;
+  background: transparent !important;
+  border: 0 !important;
+  border-radius: 0 !important;
+  box-shadow: none !important;
+}
+
+#nosotros-page #nosotros-respaldo .ventaja-wrapper > .text-center {
+  text-align: left !important;
+}
+
+#nosotros-page #nosotros-respaldo .ventaja-wrapper .section-badge {
+  margin-bottom: 16px !important;
+  padding: 6px 14px !important;
+  color: #0f172a !important;
+  background: #e0f2fe !important;
+  border: 0 !important;
+  border-radius: 9999px !important;
+  font-size: .75rem !important;
+  font-weight: 600 !important;
+  letter-spacing: .05em;
+}
+
+#nosotros-page #nosotros-respaldo .ventaja-wrapper .section-badge i {
+  color: #0f172a !important;
+  font-size: .85rem;
+}
+
+#nosotros-page #nosotros-respaldo .ventaja-wrapper h2 {
+  margin: 0 !important;
+  color: #fff !important;
+  font-size: clamp(1.75rem, 3.1vw, 2.25rem) !important;
+  font-weight: 700 !important;
+  line-height: 1.25;
+}
+
+#nosotros-page #nosotros-respaldo .ventaja-wrapper h2 .palabra-animada {
+  color: #ff6b73 !important;
+}
+
+#nosotros-page #nosotros-respaldo .ventaja-lista .palabra-animada {
+  color: #dc2626 !important;
+}
+
+#nosotros-page #nosotros-respaldo .ventaja-wrapper h2 .palabra-animada {
+  white-space: normal !important;
+}
+
+#nosotros-page #nosotros-respaldo .ventaja-wrapper .section-divider {
+  width: 48px;
+  height: 3px;
+  margin: 18px 0 0 !important;
+  background: #dc2626 !important;
+  border-radius: 2px;
+}
+
+#nosotros-page #nosotros-respaldo .ventaja-wrapper > .row.mt-3 {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px;
+  margin-top: 30px !important;
+}
+
+#nosotros-page #nosotros-respaldo .ventaja-wrapper > .row.mt-3 > [class*="col-"] {
+  width: auto !important;
+  max-width: none !important;
+  margin: 0 !important;
+  padding: 0 !important;
+}
+
+#nosotros-page #nosotros-respaldo .ventaja-columna {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  height: 100%;
+  padding: 32px 28px !important;
+  background: #07182e !important;
+  border: 0 !important;
+  border-radius: 16px !important;
+  transition: transform .3s ease, box-shadow .3s ease, border-color .3s ease;
+}
+
+#nosotros-page #nosotros-respaldo .ventaja-columna::before {
+  content: "";
+  position: absolute;
+  top: -15%;
+  left: calc(50% - 50px);
+  z-index: -2;
+  width: 100px;
+  height: 130%;
+  background-image: linear-gradient(180deg, var(--ib-red, #d62530), #fff);
+  animation: nosotrosRotBGimg 3s linear infinite;
+}
+
+#nosotros-page #nosotros-respaldo .ventaja-columna::after {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  inset: 5px;
+  background: #07182e;
+  border-radius: 11px;
+}
+
+#nosotros-page #nosotros-respaldo .ventaja-columna > * {
+  position: relative;
+  z-index: 1;
+}
+
+@keyframes nosotrosRotBGimg {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+#nosotros-page #nosotros-respaldo .ventaja-columna:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 28px rgba(0, 183, 255, .16) !important;
+}
+
+#nosotros-page #nosotros-respaldo .ventaja-columna-imagen {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  overflow: hidden;
+  margin-bottom: 22px;
+  background: rgba(255, 255, 255, .35);
+  border: 1px dashed #cbb98f;
+  border-radius: 12px;
+}
+
+#nosotros-page #nosotros-respaldo .ventaja-columna-imagen img {
+  display: block !important;
+  width: 100% !important;
+  height: 100% !important;
+  max-width: 100% !important;
+  max-height: 100% !important;
+  object-fit: cover !important;
+  object-position: center !important;
+  border-radius: inherit !important;
+}
+
+#nosotros-page #nosotros-respaldo .ventaja-columna-icon {
+  display: flex;
+  flex: 0 0 48px;
+  width: 48px;
+  height: 48px;
+  align-items: center;
+  justify-content: center;
+  margin: 0;
+  color: var(--ib-red, #d62530) !important;
+  background: #e0f2fe !important;
+  border: 0 !important;
+  border-radius: 12px !important;
+  font-size: 1.25rem;
+}
+
+#nosotros-page #nosotros-respaldo .ventaja-columna-heading {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 20px;
+}
+
+#nosotros-page #nosotros-respaldo .ventaja-columna h3 {
+  margin: 0 !important;
+  color: #0f172a !important;
+  font-size: 1.25rem !important;
+  font-weight: 700 !important;
+  line-height: 1.3;
+}
+
+#nosotros-page #nosotros-respaldo .ventaja-lista {
+  padding: 0;
+  margin: 0;
+  list-style: none;
+}
+
+#nosotros-page #nosotros-respaldo .ventaja-lista li {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  padding: 12px 0;
+  border-bottom: 1px solid #e2e8f0;
+  color: #334155 !important;
+  font-size: .95rem;
+  line-height: 1.5;
+}
+
+#nosotros-page #nosotros-respaldo .ventaja-lista li:last-child {
+  padding-bottom: 0;
+  border-bottom: 0;
+}
+
+#nosotros-page #nosotros-respaldo .ventaja-lista li i {
+  flex-shrink: 0;
+  margin-top: 2px;
+  color: #0f172a!important;
+  font-size: 1.1rem;
+}
+
+#nosotros-page #nosotros-respaldo .ventaja-columna h3 {
+  color: #fff !important;
+}
+
+#nosotros-page #nosotros-respaldo .ventaja-lista li {
+  color: #d3deeb !important;
+  border-color: rgba(211, 222, 235, .2);
+}
+
+#nosotros-page #nosotros-respaldo .ventaja-lista li i {
+  color: var(--ib-red, #d62530) !important;
+}
+
+#nosotros-page #nosotros-respaldo .ventaja-lista .palabra-animada {
+  font-weight: 600;
+}
+
+@media (max-width: 767.98px) {
+  #nosotros-page #nosotros-respaldo .ventaja-wrapper {
+    padding: 32px 24px !important;
+  }
+
+  #nosotros-page #nosotros-respaldo .ventaja-wrapper > .row.mt-3 {
+    grid-template-columns: 1fr;
+    gap: 14px;
+  }
+
+  #nosotros-page #nosotros-respaldo .ventaja-columna {
+    padding: 24px 20px !important;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  #nosotros-page #nosotros-respaldo .ventaja-columna,
+  #nosotros-page #nosotros-respaldo .ventaja-columna:hover {
+    transform: none;
+    transition: none;
+  }
+
+  #nosotros-page #nosotros-respaldo .ventaja-columna::before {
+    animation: none;
+  }
+}

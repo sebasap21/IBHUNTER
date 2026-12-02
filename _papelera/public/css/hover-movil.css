@@ -1,0 +1,255 @@
+/* ============================================================
+   IBHUNTER - EFECTOS "HOVER" AUTOMÁTICOS EN MÓVIL / TÁCTIL
+   ------------------------------------------------------------
+   Las tarjetas animan con :hover, y en un teléfono el hover solo
+   se activa al tocar cada una. Este archivo repite esos mismos
+   efectos con la clase .is-inview, que hover-movil.js agrega
+   cuando la tarjeta pasa por la zona central de la pantalla.
+
+   Generado a partir de las reglas :hover existentes (mismas
+   propiedades, mismas transiciones). Si cambias un :hover de una
+   tarjeta, replica el cambio aquí.
+   ============================================================ */
+
+@media (hover: none), (max-width: 991.98px) {
+
+
+  /* --- origen: estilos.css --- */
+
+  .stat-item.is-inview {
+    transform: translateY(-4px) scale(1.01);
+    border-color: var(--ibh-secondary);
+    box-shadow: 0 10px 25px rgba(2, 132, 199, 0.15);
+  }
+
+  .stat-item.is-inview::before {
+    width: 6px;
+  }
+
+  .esencia-card.is-inview {
+    transform: translateY(-6px);
+    box-shadow: 0 18px 36px rgba(2, 132, 199, 0.15);
+    border-color: var(--ibh-secondary);
+    background: #ffffff;
+  }
+
+  .esencia-card.is-inview .esencia-card-icon {
+    background: var(--ibh-secondary);
+    transform: scale(1.05);
+  }
+
+  .esencia-card.is-inview .esencia-card-icon i {
+    color: #ffffff;
+  }
+
+  .estructura-card.is-inview {
+    transform: translateY(-4px);
+    box-shadow: 0 12px 28px rgba(2, 132, 199, 0.12);
+  }
+
+
+  /* --- origen: nosotros --- */
+
+  .esencia-card.is-inview {
+    transform:
+                translateY(-7px);
+    box-shadow:
+                0 14px 32px
+                rgba(0, 86, 179, 0.12);
+    border-color:
+                rgba(56, 189, 248, 0.65);
+  }
+
+  .esencia-card.is-inview::before {
+    transform:
+                scaleX(1);
+  }
+
+  .esencia-card.is-inview .esencia-card-icon {
+    transform:
+                scale(1.12)
+                ;
+    color:
+                #ffffff;
+    background:
+                linear-gradient(
+                    135deg,
+                    #071e40,
+                    #0056b3
+                );
+    border-color:
+                transparent;
+    box-shadow:
+                0 8px 20px
+                rgba(0, 86, 179, 0.22);
+  }
+
+
+  /* --- origen: servicios --- */
+
+  .service-card.is-inview {
+    transform:
+                translateY(-9px);
+    box-shadow:
+                0 18px 38px
+                rgba(7, 30, 64, 0.12);
+    border-color:
+                rgba(0, 86, 179, 0.28);
+  }
+
+  .service-card.is-inview::after {
+    transform:
+                scaleX(1);
+  }
+
+  .service-card.is-inview .service-img-wrapper img {
+    transform:
+                scale(1.08);
+  }
+
+  .service-card.is-inview .service-img-overlay {
+    background:
+                linear-gradient(
+                    to bottom,
+                    rgba(0, 86, 179, 0.08),
+                    rgba(7, 30, 64, 0.63)
+                );
+  }
+
+  .service-card.is-inview .service-card-title i {
+    color:
+                #ffffff;
+    background:
+                linear-gradient(
+                    135deg,
+                    #071e40,
+                    #0056b3
+                );
+    transform:
+                scale(1.08)
+                ;
+    box-shadow:
+                0 6px 15px
+                rgba(0, 86, 179, 0.20);
+  }
+
+  .service-card.is-inview .service-card-badge i {
+    transform:
+                scale(1.12);
+  }
+
+  .consultoria-box.is-inview {
+    border-color:
+                rgba(0, 86, 179, 0.28);
+    box-shadow:
+                0 15px 35px
+                rgba(0, 86, 179, 0.09);
+    transform:
+                translateY(-3px);
+  }
+
+  .consultoria-box.is-inview::before {
+    transform:
+                scaleY(1);
+  }
+
+  .consultoria-box.is-inview .consultoria-title i {
+    transform:
+                
+                scale(1.1);
+  }
+
+
+  /* --- origen: metodologia --- */
+
+  .comparativa-card.is-inview {
+    transform:
+                translateY(-5px);
+    box-shadow:
+                0 16px 35px rgba(11, 40, 82, 0.10);
+  }
+
+  .method-card.is-inview {
+    transform:
+                translateY(-8px);
+    border-color:
+                #bfdbfe;
+    box-shadow:
+                0 22px 45px rgba(11, 40, 82, 0.12);
+  }
+
+  .method-card.is-inview::before {
+    transform:
+                scaleX(1);
+  }
+
+  .method-card.is-inview .method-image {
+    transform:
+                scale(1.07);
+  }
+
+  .method-card.is-inview .step-number {
+    color:
+                #ffffff;
+    background:
+                var(--azul-corporativo);
+    transform:
+                scale(1.08)
+                ;
+  }
+
+  .costos-card.is-inview .costos-icon {
+    transform:
+                translateY(-5px)
+                ;
+    box-shadow:
+                0 17px 30px rgba(30, 58, 138, 0.14);
+  }
+
+
+  /* --- origen: diferencia --- */
+
+  .diff-card.is-inview {
+    transform:
+                translateY(-7px);
+    box-shadow:
+                var(--ib-shadow-hover);
+    border-color:
+                #c4ddf1;
+  }
+
+  .diff-card.is-inview::before {
+    opacity:
+                1;
+  }
+
+  .diff-card.is-inview::after {
+    transform:
+                scale(1.35);
+  }
+
+  .diff-card.is-inview .stat-icon {
+    transform:
+                translateY(-3px)
+                ;
+    box-shadow:
+                0 12px 24px rgba(37, 99, 235, 0.12);
+  }
+
+  .diff-card.is-inview .diff-img-container img {
+    transform:
+                scale(1.055);
+  }
+
+
+  /* --- origen: contacto --- */
+
+  .info-box-contact.is-inview {
+    border-color: #0284c7;
+    transform:
+                translateY(-2px);
+    box-shadow:
+                0 5px 14px rgba(0, 0, 0, 0.06);
+  }
+
+}

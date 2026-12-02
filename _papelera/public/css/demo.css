@@ -1,0 +1,284 @@
+@charset "utf-8";
+
+/* ============================================================
+   VARIABLES Y CONFIGURACIÓN GLOBAL (ALTA GAMA)
+   ============================================================ */
+:root {
+  --ibh-primary: #071e40;
+  --ibh-secondary: #0085B0;
+  --ibh-royal: #2563eb;
+  --ibh-accent: #0ea5e9;
+  --ibh-dark: #071e40;
+  --ibh-gray: #2c3e50;
+  --ibh-gray-light: #5c768d;
+  --ibh-bg: #f4f8fb;
+  --ibh-card-bg: #ffffff;
+  --ibh-border: #e1ecf4;
+  --ibh-border-focus: #0085B0;
+  --ibh-shadow: 0 10px 30px -5px rgba(0, 133, 176, 0.12);
+  --ibh-transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+/* ============================================================
+   ESTILOS BASE
+   ============================================================ */
+body {
+  padding: 0;
+  margin: 0;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  font-size: 1rem;
+  line-height: 1.6;
+  color: var(--ibh-gray);
+  background: linear-gradient(135deg, #f4f8fb 0%, #e9f2fa 100%);
+  min-height: 100vh;
+  -webkit-font-smoothing: antialiased;
+}
+
+h1 {
+  font-size: 1.75rem;
+  font-weight: 700;
+  color: var(--ibh-primary);
+  letter-spacing: -0.4px;
+  margin-bottom: 0.5em;
+  animation: fadeInDown 0.6s ease both;
+}
+
+small {
+  font-size: 0.75rem;
+  color: var(--ibh-gray-light);
+  font-weight: 500;
+}
+
+a {
+  color: var(--ibh-secondary);
+  text-decoration: none;
+  font-weight: 600;
+  transition: var(--ibh-transition);
+  position: relative;
+}
+
+a:hover, 
+a:focus {
+  color: var(--ibh-royal);
+  text-shadow: 0 0 1px rgba(0, 133, 176, 0.3);
+  outline: none;
+}
+
+a::after {
+  content: '';
+  position: absolute;
+  width: 0;
+  height: 2px;
+  bottom: -2px;
+  left: 0;
+  background-color: var(--ibh-royal);
+  transition: width 0.3s ease;
+}
+
+a:hover::after, 
+a:focus::after {
+  width: 100%;
+}
+
+/* ============================================================
+   FORMULARIOS E INPUTS MEJORADOS CON ANIMACIÓN
+   ============================================================ */
+input, 
+fieldset {
+  font-family: inherit;
+  font-size: 1rem;
+  margin: 0;
+  padding: 0;
+  border: 0;
+}
+
+.bshadow0, 
+input {
+  box-shadow: inset 0 -2px #d0e1ed;
+  transition: var(--ibh-transition);
+}
+
+input {
+  color: var(--ibh-primary);
+  line-height: 1.5;
+  height: 2.2em;
+  padding: .35em .75em;
+  background: #ffffff;
+  border-radius: 8px;
+  border: 1px solid var(--ibh-border);
+}
+
+input:hover {
+  box-shadow: inset 0 -2px var(--ibh-secondary);
+  border-color: rgba(0, 133, 176, 0.4);
+}
+
+input:focus {
+  outline: none;
+  background: #ffffff;
+  box-shadow: 0 0 0 4px rgba(0, 133, 176, 0.15), inset 0 -2px var(--ibh-secondary);
+  border-color: var(--ibh-secondary);
+  transform: translateY(-1px);
+}
+
+/* ============================================================
+   TARJETAS (.glyph) CON ANIMACIONES DE ENTRADA Y HOVER FLUIDO
+   ============================================================ */
+.glyph {
+  font-size: 16px;
+  width: 15em;
+  padding: 1.25em;
+  margin-right: 2em;
+  margin-bottom: 2em;
+  float: left;
+  overflow: hidden;
+  background: var(--ibh-card-bg);
+  border-radius: 14px;
+  border: 1px solid var(--ibh-border);
+  box-shadow: var(--ibh-shadow);
+  transition: var(--ibh-transition);
+  animation: scaleUpIn 0.5s cubic-bezier(0.16, 1, 0.3, 1) both;
+  position: relative;
+}
+
+/* Efecto barra superior decorativa animada en la tarjeta */
+.glyph::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 4px;
+  background: linear-gradient(90deg, var(--ibh-primary), var(--ibh-secondary));
+  opacity: 0.8;
+  transition: opacity 0.3s ease;
+}
+
+.glyph:hover {
+  transform: translateY(-6px) scale(1.02);
+  box-shadow: 0 20px 40px -10px rgba(0, 133, 176, 0.2);
+  border-color: var(--ibh-secondary);
+}
+
+.liga {
+  width: 100%;
+  width: calc(100% - 1em);
+  word-break: break-all;
+}
+
+/* ============================================================
+   UTILIDADES DE TEXTO Y ALINEACIÓN
+   ============================================================ */
+.talign-right { text-align: right; }
+.talign-center { text-align: center; }
+
+.bgc1 { 
+  background: #e9f2fa; 
+  border-radius: 6px;
+  padding: 0.2em 0.5em;
+}
+
+.fgc1 { color: var(--ibh-gray-light); }
+.fgc0 { color: var(--ibh-primary); font-weight: 700; }
+
+p {
+  margin-top: 1em;
+  margin-bottom: 1em;
+}
+
+/* ============================================================
+   MÁRGENES Y PADDING DINÁMICOS
+   ============================================================ */
+.mvm { margin-top: .75em; margin-bottom: .75em; }
+.mtn { margin-top: 0; }
+.mtl, .mal { margin-top: 1.5em; }
+.mbl, .mal { margin-bottom: 1.5em; }
+.mal, .mhl { margin-left: 1.5em; margin-right: 1.5em; }
+.mhmm { margin-left: 1em; margin-right: 1em; }
+.mls { margin-left: .25em; }
+
+.ptl { padding-top: 1.5em; }
+.pbs, .pvs { padding-bottom: .25em; }
+.pvs, .pts { padding-top: .25em; }
+
+/* ============================================================
+   SISTEMA DE DISEÑO / GRID (CLEAN FLOAT)
+   ============================================================ */
+.unit { float: left; }
+.unitRight { float: right; }
+
+.size1of2 { width: 50%; }
+.size1of1 { width: 100%; }
+
+.clearfix::before, 
+.clearfix::after {
+  content: " ";
+  display: table;
+}
+
+.clearfix::after { clear: both; }
+
+.hidden-true { display: none !important; }
+
+/* ============================================================
+   COMPONENTES ESPECÍFICOS Y TEST DRIVE
+   ============================================================ */
+.textbox0 {
+  width: 3.5em;
+  background: #e9f2fa;
+  color: var(--ibh-primary);
+  padding: .35em .6em;
+  line-height: 1.5;
+  height: 2em;
+  border-radius: 6px;
+  font-weight: 600;
+  text-align: center;
+  border: 1px solid rgba(0, 133, 176, 0.2);
+  transition: var(--ibh-transition);
+}
+
+.textbox0:focus {
+  background: #ffffff;
+  outline: none;
+  box-shadow: 0 0 0 3px rgba(0, 133, 176, 0.2);
+}
+
+#testDrive {
+  display: block;
+  padding-top: 32px;
+  line-height: 1.6;
+  animation: fadeIn 0.8s ease both;
+}
+
+.fs0 { font-size: 1rem; }
+.fs1 { font-size: 2rem; font-weight: 800; letter-spacing: -0.5px; }
+
+/* ============================================================
+   KEYFRAMES DE ANIMACIONES PROFESIONALES
+   ============================================================ */
+@keyframes scaleUpIn {
+  0% {
+    opacity: 0;
+    transform: translateY(20px) scale(0.95);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+@keyframes fadeInDown {
+  0% {
+    opacity: 0;
+    transform: translateY(-15px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes fadeIn {
+  0% { opacity: 0; }
+  100% { opacity: 1; }
+}

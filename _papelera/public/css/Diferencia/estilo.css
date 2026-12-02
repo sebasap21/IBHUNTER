@@ -1,0 +1,906 @@
+/* ============================================================
+   DIFERENCIA - IBHUNTERS (VERSIÓN ALTA GAMA: DESKTOP & MOBILE)
+   Paleta: Azules Formales Corporativos, Zafiro y Reflejos Tech
+   ============================================================ */
+
+:root {
+    --ibh-d-primary: #071e40;
+    --ibh-d-navy-deep: #030a17;
+    --ibh-d-navy-mid: #061836;
+    --ibh-d-navy-card: #08214a;
+    --ibh-d-royal: #1d4ed8;
+    --ibh-d-accent: #2563eb;
+    --ibh-d-secondary: #0077b6;
+    --ibh-d-cyan: #38bdf8;
+    --ibh-d-cyan-glow: rgba(56, 189, 248, 0.28);
+    --ibh-d-light: #f8fafc;
+    --ibh-d-gray: #475569;
+    --ibh-d-gray-light: #64748b;
+    --ibh-d-border: rgba(7, 30, 64, 0.08);
+    --ibh-d-transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+/* ============================================================
+   KEYFRAMES DECORATIVOS & AMBIENTALES
+   ============================================================ */
+
+@keyframes pulseGlow {
+    0%, 100% {
+        transform: scale(1);
+        opacity: 0.35;
+    }
+    50% {
+        transform: scale(1.06);
+        opacity: 0.65;
+    }
+}
+
+@keyframes floatIcon {
+    0%, 100% {
+        transform: translateY(0);
+    }
+    50% {
+        transform: translateY(-5px);
+    }
+}
+
+@keyframes shimmerBg {
+    0% {
+        background-position: -200% 0;
+    }
+    100% {
+        background-position: 200% 0;
+    }
+}
+
+/* ============================================================
+   CONTENEDOR GENERAL DE SECCIÓN
+   ============================================================ */
+
+.diferencia-section {
+    padding: clamp(50px, 7vw, 95px) 0;
+    background: radial-gradient(circle at 50% 0%, #f1f5fa 0%, #ffffff 65%);
+    position: relative;
+    overflow: hidden;
+    contain: paint; /* Previene scroll horizontal accidental */
+}
+
+/* Luces ambientales optimizadas */
+.diferencia-section::before {
+    content: '';
+    position: absolute;
+    top: 5%;
+    right: -5%;
+    width: clamp(280px, 45vw, 550px);
+    height: clamp(280px, 45vw, 550px);
+    background: radial-gradient(circle, rgba(0, 119, 182, 0.08) 0%, transparent 65%);
+    pointer-events: none;
+    animation: pulseGlow 8s ease-in-out infinite;
+    filter: blur(40px);
+}
+
+.diferencia-section::after {
+    content: '';
+    position: absolute;
+    bottom: -5%;
+    left: -5%;
+    width: clamp(300px, 45vw, 600px);
+    height: clamp(300px, 45vw, 600px);
+    background: radial-gradient(circle, rgba(7, 30, 64, 0.05) 0%, transparent 70%);
+    pointer-events: none;
+    animation: pulseGlow 10s ease-in-out infinite alternate;
+    filter: blur(50px);
+}
+
+/* ============================================================
+   SECCIÓN 1: EXPERIENCIA ACUMULADA Y CAPACIDAD OPERATIVA
+   ============================================================ */
+
+.experiencia-wrapper {
+    background: rgba(255, 255, 255, 0.96);
+    backdrop-filter: blur(14px);
+    -webkit-backdrop-filter: blur(14px);
+    border-radius: 28px;
+    padding: clamp(26px, 5vw, 55px) clamp(18px, 4vw, 48px);
+    border: 1px solid rgba(0, 119, 182, 0.16);
+    box-shadow: 0 20px 45px rgba(7, 30, 64, 0.06), 0 0 0 1px rgba(255, 255, 255, 0.8) inset;
+    position: relative;
+    overflow: hidden;
+    margin-bottom: 35px;
+}
+
+/* Línea superior luminosa */
+.experiencia-wrapper::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 4px;
+    background: linear-gradient(90deg, #071e40, #1d4ed8, #38bdf8, #071e40);
+    background-size: 300% 100%;
+    animation: shimmerBg 6s linear infinite;
+}
+
+.experiencia-badge {
+    display: inline-flex;
+    margin: 0 auto 14px;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    background: linear-gradient(135deg, rgba(7, 30, 64, 0.05), rgba(0, 119, 182, 0.1));
+    color: var(--ibh-d-primary);
+    font-size: 0.74rem;
+    font-weight: 800;
+    padding: 7px 16px;
+    border-radius: 50px;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    border: 1px solid rgba(0, 119, 182, 0.18);
+    box-shadow: 0 3px 10px rgba(0, 119, 182, 0.06);
+}
+
+.experiencia-badge i {
+    color: var(--ibh-d-secondary);
+    font-size: 0.95rem;
+    animation: floatIcon 3s ease-in-out infinite;
+}
+
+.experiencia-title {
+    font-size: clamp(1.55rem, 4.5vw, 2.25rem);
+    font-weight: 900;
+    color: var(--ibh-d-primary);
+    text-align: center;
+    margin-bottom: 8px;
+    letter-spacing: -0.5px;
+    line-height: 1.25;
+}
+
+.experiencia-title .highlight {
+    color: var(--ibh-d-secondary);
+    position: relative;
+    display: inline-block;
+}
+
+.experiencia-title .highlight::after {
+    content: '';
+    position: absolute;
+    bottom: 2px;
+    left: 0;
+    right: 0;
+    height: 32%;
+    background: rgba(56, 189, 248, 0.22);
+    border-radius: 4px;
+    z-index: -1;
+}
+
+.experiencia-divider {
+    width: 60px;
+    height: 3.5px;
+    background: linear-gradient(90deg, var(--ibh-d-secondary), var(--ibh-d-primary));
+    margin: 12px auto 0;
+    border-radius: 4px;
+}
+
+/* ============================================================
+   KPIS DE EXPERIENCIA (GRID UNIFORME Y TÁCTIL)
+   ============================================================ */
+
+.experiencia-kpis > [class*="col-"] {
+    display: flex;
+}
+
+.experiencia-kpi-card {
+    width: 100%;
+    background: #ffffff;
+    border-radius: 20px;
+    padding: clamp(22px, 3.5vw, 32px) clamp(16px, 2.5vw, 22px);
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    border: 1px solid var(--ibh-d-border);
+    transition: var(--ibh-d-transition);
+    position: relative;
+    overflow: hidden;
+    box-shadow: 0 6px 20px rgba(7, 30, 64, 0.03);
+    -webkit-tap-highlight-color: transparent;
+}
+
+.experiencia-kpi-card::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 3.5px;
+    background: linear-gradient(90deg, var(--ibh-d-primary), var(--ibh-d-secondary));
+    transform: scaleX(0);
+    transform-origin: left;
+    transition: transform 0.35s ease;
+}
+
+.experiencia-kpi-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 16px 35px rgba(0, 119, 182, 0.12);
+    border-color: rgba(0, 119, 182, 0.3);
+}
+
+.experiencia-kpi-card:hover::before {
+    transform: scaleX(1);
+}
+
+.experiencia-kpi-card:active {
+    transform: scale(0.98);
+}
+
+.experiencia-kpi-icon {
+    width: 52px;
+    height: 52px;
+    border-radius: 14px;
+    background: rgba(0, 119, 182, 0.08);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 14px;
+    font-size: 1.35rem;
+    color: var(--ibh-d-secondary);
+    transition: var(--ibh-d-transition);
+    border: 1px solid rgba(0, 119, 182, 0.12);
+}
+
+.experiencia-kpi-card:hover .experiencia-kpi-icon {
+    background: linear-gradient(135deg, var(--ibh-d-primary), var(--ibh-d-secondary));
+    color: #ffffff;
+    transform: scale(1.08) ;
+    box-shadow: 0 8px 20px rgba(7, 30, 64, 0.25);
+}
+
+.experiencia-kpi-number {
+    display: block;
+    font-size: clamp(1.8rem, 4.5vw, 2.3rem);
+    font-weight: 900;
+    color: var(--ibh-d-primary);
+    line-height: 1.1;
+    margin-bottom: 6px;
+    letter-spacing: -0.5px;
+}
+
+.experiencia-kpi-label {
+    display: block;
+    font-size: 0.88rem;
+    font-weight: 800;
+    color: #0f172a;
+    margin-bottom: 6px;
+    line-height: 1.35;
+}
+
+.experiencia-kpi-card small {
+    display: block;
+    font-size: 0.75rem;
+    color: var(--ibh-d-gray-light);
+    line-height: 1.4;
+    margin-top: auto;
+}
+
+/* ============================================================
+   TARJETAS INFORMATIVAS (LICITACIONES & COMERCIAL)
+   ============================================================ */
+
+.experiencia-info-card {
+    background: #ffffff;
+    border-radius: 20px;
+    padding: clamp(22px, 3.5vw, 32px) clamp(18px, 3vw, 26px);
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    border-left: 4.5px solid var(--ibh-d-secondary);
+    border-top: 1px solid var(--ibh-d-border);
+    border-right: 1px solid var(--ibh-d-border);
+    border-bottom: 1px solid var(--ibh-d-border);
+    transition: var(--ibh-d-transition);
+    box-shadow: 0 6px 20px rgba(7, 30, 64, 0.03);
+}
+
+.experiencia-info-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 14px 32px rgba(0, 119, 182, 0.1);
+    border-color: rgba(0, 119, 182, 0.25);
+    border-left-width: 6px;
+}
+
+.experiencia-info-icon {
+    width: 44px;
+    height: 44px;
+    border-radius: 12px;
+    background: rgba(0, 119, 182, 0.08);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.15rem;
+    color: var(--ibh-d-secondary);
+    margin-bottom: 14px;
+    transition: transform 0.3s ease;
+    border: 1px solid rgba(0, 119, 182, 0.12);
+}
+
+.experiencia-info-card:hover .experiencia-info-icon {
+    transform: scale(1.1);
+}
+
+.experiencia-info-card h4 {
+    font-size: 1.1rem;
+    font-weight: 800;
+    color: var(--ibh-d-primary);
+    margin-bottom: 8px;
+    letter-spacing: -0.2px;
+}
+
+.experiencia-info-card p {
+    font-size: 0.91rem;
+    color: var(--ibh-d-gray);
+    line-height: 1.7;
+    margin: 0;
+}
+
+.experiencia-info-card strong {
+    color: var(--ibh-d-primary);
+    font-weight: 700;
+}
+
+/* ============================================================
+   SECCIÓN 2: CAPACIDAD DE RESOLUCIÓN (DARK THEME CORPORATIVO)
+   ============================================================ */
+
+.resolucion-wrapper {
+    background: linear-gradient(145deg, #020814 0%, #061938 50%, #0a2752 100%);
+    border-radius: 28px;
+    padding: clamp(26px, 5vw, 55px) clamp(18px, 4vw, 48px);
+    position: relative;
+    overflow: hidden;
+    box-shadow: 0 25px 60px rgba(2, 8, 20, 0.45);
+    margin-bottom: 35px;
+    border: 1px solid rgba(56, 189, 248, 0.22);
+}
+
+.resolucion-wrapper::before {
+    content: '';
+    position: absolute;
+    top: -30%;
+    right: -10%;
+    width: 60%;
+    height: 160%;
+    background: radial-gradient(circle, rgba(56, 189, 248, 0.14) 0%, transparent 65%);
+    pointer-events: none;
+    animation: pulseGlow 6s ease-in-out infinite;
+    filter: blur(40px);
+}
+
+.resolucion-badge {
+    display: inline-flex;
+    margin: 0 auto 14px;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    background: linear-gradient(135deg, rgba(7, 30, 64, 0.8) 0%, rgba(29, 78, 216, 0.35) 100%);
+    color: var(--ibh-d-cyan);
+    font-size: 0.74rem;
+    font-weight: 800;
+    padding: 7px 18px;
+    border-radius: 50px;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    border: 1px solid rgba(56, 189, 248, 0.35);
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3), 0 0 15px rgba(56, 189, 248, 0.18);
+}
+
+.resolucion-badge i {
+    color: var(--ibh-d-cyan);
+    font-size: 0.95rem;
+    animation: floatIcon 3s ease-in-out infinite;
+}
+
+.resolucion-title {
+    font-size: clamp(1.55rem, 4.5vw, 2.25rem);
+    font-weight: 900;
+    color: #ffffff;
+    text-align: center;
+    margin-bottom: 8px;
+    letter-spacing: -0.5px;
+    line-height: 1.25;
+}
+
+.resolucion-title .highlight {
+    background: linear-gradient(135deg, #38bdf8 0%, #60a5fa 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    filter: drop-shadow(0 0 14px rgba(56, 189, 248, 0.45));
+    position: relative;
+    display: inline-block;
+}
+
+.resolucion-title .highlight::after {
+    content: '';
+    position: absolute;
+    bottom: -3px;
+    left: 2%;
+    width: 96%;
+    height: 3.5px;
+    background: linear-gradient(90deg, #38bdf8, #1d4ed8);
+    border-radius: 3px;
+    box-shadow: 0 0 10px rgba(56, 189, 248, 0.6);
+}
+
+.resolucion-divider {
+    width: 60px;
+    height: 3.5px;
+    background: linear-gradient(90deg, transparent, #38bdf8, #1d4ed8, transparent);
+    margin: 16px auto 18px;
+    border-radius: 4px;
+    box-shadow: 0 0 12px rgba(56, 189, 248, 0.5);
+}
+
+.resolucion-subtitle {
+    color: rgba(226, 232, 240, 0.85);
+    font-size: clamp(0.9rem, 2.4vw, 1rem);
+    line-height: 1.65;
+    max-width: 740px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+/* ============================================================
+   TARJETAS DE CASOS (DISEÑO ERGONÓMICO EN MÓVIL Y PC)
+   ============================================================ */
+
+.resolucion-wrapper .row > [class*="col-"] {
+    margin-bottom: 16px;
+}
+
+.caso-card {
+    display: flex;
+    align-items: flex-start;
+    gap: 16px;
+    background: linear-gradient(145deg, rgba(255, 255, 255, 0.05) 0%, rgba(11, 35, 75, 0.4) 100%);
+    border-radius: 20px;
+    padding: 22px 20px;
+    height: 100%;
+    border: 1px solid rgba(56, 189, 248, 0.18);
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.28);
+    transition: var(--ibh-d-transition);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    position: relative;
+    overflow: hidden;
+    -webkit-tap-highlight-color: transparent;
+}
+
+.caso-card::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: radial-gradient(circle at top left, rgba(56, 189, 248, 0.12) 0%, transparent 60%);
+    pointer-events: none;
+    opacity: 0;
+    transition: opacity 0.35s ease;
+}
+
+.caso-card:hover {
+    background: linear-gradient(145deg, rgba(255, 255, 255, 0.08) 0%, rgba(16, 52, 110, 0.5) 100%);
+    transform: translateY(-5px);
+    border-color: rgba(56, 189, 248, 0.55);
+    box-shadow: 0 16px 36px rgba(0, 0, 0, 0.4), 0 0 18px rgba(56, 189, 248, 0.2);
+}
+
+.caso-card:hover::before {
+    opacity: 1;
+}
+
+.caso-card:active {
+    transform: scale(0.985);
+}
+
+.caso-icon {
+    flex-shrink: 0;
+    width: 48px;
+    height: 48px;
+    border-radius: 14px;
+    background: linear-gradient(135deg, rgba(7, 30, 64, 0.9) 0%, rgba(29, 78, 216, 0.6) 100%);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.25rem;
+    color: var(--ibh-d-cyan);
+    transition: var(--ibh-d-transition);
+    border: 1.5px solid rgba(56, 189, 248, 0.4);
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.35), inset 0 0 10px rgba(56, 189, 248, 0.2);
+}
+
+.caso-card:hover .caso-icon {
+    background: linear-gradient(135deg, #1d4ed8 0%, #38bdf8 100%);
+    color: #ffffff;
+    transform: scale(1.1) ;
+    border-color: #ffffff;
+    box-shadow: 0 0 20px rgba(56, 189, 248, 0.7);
+}
+
+.caso-content {
+    flex-grow: 1;
+}
+
+.caso-content h4 {
+    font-size: 1.05rem;
+    font-weight: 800;
+    color: #ffffff;
+    margin-bottom: 6px;
+    line-height: 1.35;
+    letter-spacing: -0.2px;
+}
+
+.caso-content p {
+    font-size: 0.9rem;
+    color: rgba(226, 232, 240, 0.85);
+    line-height: 1.6;
+    margin: 0;
+}
+
+.caso-content strong {
+    color: var(--ibh-d-cyan);
+    font-weight: 700;
+    text-shadow: 0 0 10px rgba(56, 189, 248, 0.25);
+}
+
+/* Nota final destacada */
+.resolucion-nota {
+    display: flex;
+    gap: 18px;
+    align-items: flex-start;
+    background: linear-gradient(135deg, rgba(56, 189, 248, 0.09) 0%, rgba(29, 78, 216, 0.08) 100%);
+    border-left: 4.5px solid var(--ibh-d-cyan);
+    border-radius: 20px;
+    padding: 22px 24px;
+    margin-top: 32px;
+    border-top: 1px solid rgba(56, 189, 248, 0.22);
+    border-right: 1px solid rgba(56, 189, 248, 0.22);
+    border-bottom: 1px solid rgba(56, 189, 248, 0.22);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.35);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+}
+
+.resolucion-nota-icon {
+    flex-shrink: 0;
+    width: 44px;
+    height: 44px;
+    border-radius: 12px;
+    background: rgba(56, 189, 248, 0.18);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.25rem;
+    color: var(--ibh-d-cyan);
+    box-shadow: 0 0 15px rgba(56, 189, 248, 0.35);
+    border: 1px solid rgba(56, 189, 248, 0.3);
+}
+
+.resolucion-nota p {
+    color: rgba(241, 245, 249, 0.92);
+    font-size: 0.92rem;
+    line-height: 1.65;
+    margin: 0;
+}
+
+.resolucion-nota strong {
+    color: var(--ibh-d-cyan);
+    font-weight: 800;
+    text-shadow: 0 0 8px rgba(56, 189, 248, 0.3);
+}
+
+/* ============================================================
+   SECCIÓN 3: PILARES DIFERENCIALES (DECORADO ALTA GAMA)
+   ============================================================ */
+
+.pilares-wrapper {
+    background: rgba(255, 255, 255, 0.96);
+    backdrop-filter: blur(14px);
+    -webkit-backdrop-filter: blur(14px);
+    border-radius: 28px;
+    padding: clamp(28px, 5vw, 55px) clamp(18px, 4vw, 48px);
+    border: 1px solid rgba(0, 119, 182, 0.16);
+    box-shadow: 0 20px 45px rgba(7, 30, 64, 0.06), 0 0 0 1px rgba(255, 255, 255, 0.8) inset;
+    position: relative;
+    overflow: hidden;
+}
+
+.pilares-wrapper::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 4px;
+    background: linear-gradient(90deg, #071e40, #0077b6, #38bdf8, #071e40);
+    background-size: 300% 100%;
+    animation: shimmerBg 6s linear infinite;
+}
+
+.pilares-badge {
+    display: inline-flex;
+    margin: 0 auto 14px;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    background: linear-gradient(135deg, rgba(7, 30, 64, 0.06) 0%, rgba(0, 119, 182, 0.12) 100%);
+    color: var(--ibh-d-primary);
+    font-size: 0.74rem;
+    font-weight: 800;
+    padding: 7px 18px;
+    border-radius: 50px;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    border: 1px solid rgba(0, 119, 182, 0.22);
+    box-shadow: 0 4px 14px rgba(0, 119, 182, 0.08);
+}
+
+.pilares-badge i {
+    color: var(--ibh-d-secondary);
+    font-size: 0.95rem;
+    animation: floatIcon 3s ease-in-out infinite;
+}
+
+.pilares-title {
+    font-size: clamp(1.55rem, 4.5vw, 2.25rem);
+    font-weight: 900;
+    color: var(--ibh-d-primary);
+    text-align: center;
+    margin-bottom: 8px;
+    letter-spacing: -0.5px;
+    line-height: 1.25;
+}
+
+.pilares-title .highlight {
+    background: linear-gradient(135deg, #0077b6 0%, #1d4ed8 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    position: relative;
+    display: inline-block;
+}
+
+.pilares-title .highlight::after {
+    content: '';
+    position: absolute;
+    bottom: -3px;
+    left: 2%;
+    width: 96%;
+    height: 3.5px;
+    background: linear-gradient(90deg, #38bdf8, #1d4ed8);
+    border-radius: 3px;
+    box-shadow: 0 2px 8px rgba(56, 189, 248, 0.4);
+}
+
+.pilares-divider {
+    width: 60px;
+    height: 3.5px;
+    background: linear-gradient(90deg, transparent, var(--ibh-d-secondary), #38bdf8, transparent);
+    margin: 16px auto 0;
+    border-radius: 4px;
+}
+
+/* ============================================================
+   TARJETAS DE PILARES (ESTRUCTURA PREMIUM)
+   ============================================================ */
+
+.pilar-card {
+    background: linear-gradient(165deg, #ffffff 0%, #f8fbff 100%);
+    border-radius: 22px;
+    padding: clamp(24px, 4vw, 34px) clamp(18px, 3.5vw, 26px);
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    border: 1px solid rgba(0, 119, 182, 0.14);
+    transition: var(--ibh-d-transition);
+    position: relative;
+    overflow: hidden;
+    box-shadow: 0 10px 28px rgba(7, 30, 64, 0.04);
+    -webkit-tap-highlight-color: transparent;
+}
+
+.pilar-card::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 4.5px;
+    height: 100%;
+    background: linear-gradient(180deg, #071e40 0%, #0077b6 50%, #38bdf8 100%);
+    transition: width 0.3s ease;
+}
+
+.pilar-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 18px 42px rgba(0, 119, 182, 0.12);
+    border-color: rgba(0, 119, 182, 0.3);
+}
+
+.pilar-card:hover::before {
+    width: 7px;
+}
+
+.pilar-card:active {
+    transform: scale(0.985);
+}
+
+/* Icono corporativo con relieve y resplandor zafiro */
+.pilar-icon {
+    width: 52px;
+    height: 52px;
+    border-radius: 14px;
+    background: linear-gradient(135deg, #071e40 0%, #0a2d5a 50%, #1d4ed8 100%);
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.35rem;
+    color: #38bdf8;
+    margin-bottom: 18px;
+    transition: var(--ibh-d-transition);
+    box-shadow: 0 8px 20px rgba(7, 30, 64, 0.22);
+    border: 1.5px solid rgba(56, 189, 248, 0.35);
+}
+
+.pilar-card:hover .pilar-icon {
+    transform: scale(1.08) ;
+    border-color: #38bdf8;
+    box-shadow: 0 10px 24px rgba(29, 78, 216, 0.35);
+}
+
+.pilar-card h4 {
+    font-size: 1.15rem;
+    font-weight: 800;
+    color: var(--ibh-d-primary);
+    margin-bottom: 12px;
+    line-height: 1.35;
+    letter-spacing: -0.2px;
+}
+
+.pilar-card p {
+    font-size: 0.91rem;
+    color: var(--ibh-d-gray);
+    line-height: 1.7;
+    margin-bottom: 12px;
+}
+
+.pilar-card p:last-child {
+    margin-bottom: 0;
+}
+
+.pilar-card strong {
+    color: var(--ibh-d-primary);
+    font-weight: 700;
+}
+
+/* Tags de sectores y atributos clave */
+.pilar-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 7px;
+    margin-top: auto;
+    padding-top: 14px;
+    border-top: 1px dashed rgba(7, 30, 64, 0.08);
+}
+
+.pilar-tag {
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    background: rgba(7, 30, 64, 0.035);
+    color: var(--ibh-d-primary);
+    padding: 4px 11px;
+    border-radius: 50px;
+    font-size: 0.73rem;
+    font-weight: 700;
+    border: 1px solid rgba(7, 30, 64, 0.07);
+    letter-spacing: 0.2px;
+}
+
+.pilar-tag i {
+    color: var(--ibh-d-secondary);
+    font-size: 0.72rem;
+}
+
+/* ============================================================
+   RESPONSIVE MÓVIL Y TABLET
+   ============================================================ */
+
+@media (max-width: 991px) {
+    .diferencia-section {
+        padding: 55px 0;
+    }
+
+    .experiencia-wrapper,
+    .resolucion-wrapper,
+    .pilares-wrapper {
+        padding: 32px 20px;
+        border-radius: 22px;
+        margin-bottom: 25px;
+    }
+}
+
+@media (max-width: 767px) {
+    .diferencia-section {
+        padding: 42px 0;
+    }
+
+    .experiencia-wrapper,
+    .resolucion-wrapper,
+    .pilares-wrapper {
+        padding: 24px 16px;
+        border-radius: 20px;
+        margin-bottom: 22px;
+    }
+
+    .experiencia-kpis > [class*="col-"] {
+        margin-bottom: 12px;
+    }
+
+    .experiencia-kpis > [class*="col-"]:last-child {
+        margin-bottom: 0;
+    }
+
+    .experiencia-kpi-card {
+        padding: 20px 14px;
+        border-radius: 16px;
+    }
+
+    .experiencia-info-card {
+        padding: 20px 16px;
+        border-radius: 16px;
+    }
+
+    .pilar-card {
+        padding: 22px 18px;
+        border-radius: 18px;
+    }
+
+    .caso-card {
+        padding: 16px 14px;
+        gap: 12px;
+        border-radius: 16px;
+    }
+
+    .caso-icon {
+        width: 40px;
+        height: 40px;
+        font-size: 1.05rem;
+    }
+
+    .resolucion-nota {
+        flex-direction: column;
+        text-align: center;
+        align-items: center;
+        padding: 18px 16px;
+        gap: 12px;
+    }
+}
+
+/* Pantallas pequeñas (iPhone SE / celulares compactos <= 400px) */
+@media (max-width: 400px) {
+    .experiencia-kpi-number {
+        font-size: 1.7rem;
+    }
+
+    .experiencia-kpi-label {
+        font-size: 0.82rem;
+    }
+
+    .caso-content h4 {
+        font-size: 0.96rem;
+    }
+
+    .caso-content p {
+        font-size: 0.82rem;
+    }
+}

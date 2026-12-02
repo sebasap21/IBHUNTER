@@ -1,0 +1,957 @@
+/* ============================================================
+   CONTACTO & FOOTER - IBHUNTERS (VERSIÓN MÓVIL ALTA GAMA)
+   Paleta: Azules formales, Zafiro, Marino y Deep Tech
+   ============================================================ */
+
+/* Variables de Color y Sistema */
+:root {
+    --ib-navy-deep: #020a17;
+    --ib-navy-mid: #071e40;
+    --ib-navy-card: rgba(8, 26, 54, 0.72);
+    --ib-blue-royal: #1d4ed8;
+    --ib-blue-accent: #3b82f6;
+    --ib-blue-light: #60a5fa;
+    --ib-blue-cyan: #38bdf8;
+    --ib-border-glass: rgba(96, 165, 250, 0.18);
+}
+
+.contacto-section {
+    padding: clamp(50px, 8vw, 85px) 0 clamp(40px, 6vw, 65px);
+    background: linear-gradient(145deg, #020a17 0%, #061a38 50%, #0a2d5a 100%);
+    position: relative;
+    overflow: hidden;
+    /* Previene scroll horizontal accidental en pantallas táctiles */
+    contain: paint;
+}
+
+/* Efectos ambientales de iluminación sutiles y optimizados para GPU móvil */
+.contacto-section::before {
+    content: '';
+    position: absolute;
+    top: -20%;
+    right: -25%;
+    width: 80%;
+    height: 120%;
+    background: radial-gradient(circle, rgba(59, 130, 246, 0.18) 0%, transparent 65%);
+    pointer-events: none;
+    animation: ambientPulse 8s ease-in-out infinite alternate;
+    will-change: transform, opacity;
+}
+
+.contacto-section::after {
+    content: '';
+    position: absolute;
+    bottom: -15%;
+    left: -20%;
+    width: 75%;
+    height: 100%;
+    background: radial-gradient(circle, rgba(14, 165, 233, 0.12) 0%, transparent 70%);
+    pointer-events: none;
+}
+
+@keyframes ambientPulse {
+    0% { transform: scale(1) translateY(0); opacity: 0.6; }
+    100% { transform: scale(1.08) translateY(-15px); opacity: 0.9; }
+}
+
+/* ============================================================
+   ENCABEZADOS Y BADGE
+   ============================================================ */
+
+.contacto-section .section-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    background: rgba(59, 130, 246, 0.12);
+    color: var(--ib-blue-light);
+    border: 1px solid rgba(96, 165, 250, 0.3);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    padding: 6px 16px;
+    border-radius: 50px;
+    font-size: 0.75rem;
+    font-weight: 700;
+    letter-spacing: 1.2px;
+    text-transform: uppercase;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.25);
+    margin-bottom: 12px;
+}
+
+.contacto-section .section-title-main {
+    color: #ffffff;
+    font-size: clamp(1.65rem, 5vw, 2.2rem);
+    font-weight: 800;
+    letter-spacing: -0.5px;
+    line-height: 1.25;
+    text-shadow: 0 3px 12px rgba(0, 0, 0, 0.4);
+    margin-bottom: 8px;
+}
+
+.contacto-section .section-divider {
+    background: linear-gradient(90deg, transparent, #3b82f6, #60a5fa, transparent);
+    height: 3px;
+    width: 65px;
+    border-radius: 6px;
+    margin: 14px auto 18px;
+}
+
+.contacto-section .section-subtitle {
+    color: rgba(226, 232, 240, 0.82);
+    font-size: clamp(0.88rem, 2.6vw, 0.98rem);
+    line-height: 1.55;
+    max-width: 580px;
+    margin: 0 auto;
+    padding: 0 10px;
+}
+
+/* ============================================================
+   TARJETA IZQUIERDA: INFORMACIÓN GLASSMORPHISM EJECUTIVA
+   ============================================================ */
+
+.contacto-info-wrapper {
+    background: var(--ib-navy-card);
+    backdrop-filter: blur(18px);
+    -webkit-backdrop-filter: blur(18px);
+    border-radius: 24px;
+    padding: clamp(24px, 5vw, 42px) clamp(18px, 4vw, 34px);
+    border: 1px solid var(--ib-border-glass);
+    position: relative;
+    overflow: hidden;
+    box-shadow: 0 20px 45px -10px rgba(0, 0, 0, 0.45);
+    margin-bottom: 22px;
+}
+
+/* Acento de barra lateral luminosa */
+.contacto-info-wrapper::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 4px;
+    height: 100%;
+    background: linear-gradient(180deg, #60a5fa 0%, #1d4ed8 100%);
+    box-shadow: 0 0 12px rgba(96, 165, 250, 0.5);
+}
+
+.contacto-info-header {
+    margin-bottom: 24px;
+}
+
+.contacto-info-header h3 {
+    font-size: clamp(1.25rem, 3.8vw, 1.45rem);
+    font-weight: 700;
+    color: #ffffff;
+    margin-bottom: 6px;
+    letter-spacing: -0.3px;
+}
+
+.contacto-info-header p {
+    color: rgba(226, 232, 240, 0.7);
+    font-size: 0.88rem;
+    line-height: 1.5;
+    margin: 0;
+}
+
+/* ============================================================
+   ELEMENTOS DE CONTACTO (TOUCH-FRIENDLY PARA TELÉFONO)
+   ============================================================ */
+
+.contacto-info-items {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.contacto-info-item {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    padding: 12px 16px;
+    min-height: 60px; /* Tamaño táctil ergonómico recomendado */
+    background: rgba(255, 255, 255, 0.035);
+    border-radius: 16px;
+    text-decoration: none;
+    border: 1px solid rgba(255, 255, 255, 0.06);
+    transition: all 0.25s ease;
+    -webkit-tap-highlight-color: transparent;
+}
+
+/* Respuesta inmediata al tocar con el pulgar */
+.contacto-info-item:active {
+    background: rgba(59, 130, 246, 0.14);
+    transform: scale(0.985);
+    border-color: rgba(96, 165, 250, 0.4);
+}
+
+@media (hover: hover) {
+    .contacto-info-item:hover {
+        background: rgba(59, 130, 246, 0.1);
+        transform: translateX(6px);
+        border-color: rgba(96, 165, 250, 0.35);
+        box-shadow: 0 8px 22px rgba(2, 10, 23, 0.3);
+    }
+}
+
+.contacto-info-icon {
+    flex-shrink: 0;
+    width: 44px;
+    height: 44px;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.15rem;
+    transition: transform 0.25s ease;
+}
+
+/* Paleta formal azulada con acentos tecnológicos limpios */
+.contacto-info-icon.whatsapp {
+    background: rgba(16, 185, 129, 0.14);
+    color: #34d399;
+    border: 1px solid rgba(52, 211, 153, 0.28);
+}
+
+.contacto-info-icon.email {
+    background: rgba(59, 130, 246, 0.15);
+    color: #60a5fa;
+    border: 1px solid rgba(96, 165, 250, 0.3);
+}
+
+.contacto-info-icon.ubicacion {
+    background: rgba(14, 165, 233, 0.15);
+    color: #38bdf8;
+    border: 1px solid rgba(56, 189, 248, 0.3);
+}
+
+.contacto-info-icon.horario {
+    background: rgba(99, 102, 241, 0.15);
+    color: #818cf8;
+    border: 1px solid rgba(129, 140, 248, 0.3);
+}
+
+.contacto-info-item:active .contacto-info-icon {
+    transform: scale(1.08);
+}
+
+.contacto-info-content {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+    min-width: 0; /* Previene desborde de textos largos como emails */
+}
+
+.contacto-info-content span {
+    font-size: 0.68rem;
+    color: #93c5fd;
+    text-transform: uppercase;
+    letter-spacing: 0.8px;
+    font-weight: 600;
+}
+
+.contacto-info-content strong {
+    font-size: 0.88rem;
+    color: #ffffff;
+    font-weight: 600;
+    word-break: break-word;
+    line-height: 1.35;
+}
+
+/* ============================================================
+   REDES SOCIALES
+   ============================================================ */
+
+.contacto-redes {
+    margin-top: 24px;
+    padding-top: 18px;
+    border-top: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.contacto-redes > span {
+    display: block;
+    font-size: 0.72rem;
+    color: rgba(255, 255, 255, 0.6);
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin-bottom: 12px;
+    font-weight: 600;
+}
+
+.contacto-redes-icons {
+    display: flex;
+    gap: 12px;
+    align-items: center;
+}
+
+.contacto-redes-icons a {
+    width: 44px; /* Área táctil accesible en móviles */
+    height: 44px;
+    border-radius: 12px;
+    background: rgba(255, 255, 255, 0.04);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #cbd5e1;
+    font-size: 1rem;
+    transition: all 0.25s ease;
+    border: 1px solid rgba(96, 165, 250, 0.15);
+    -webkit-tap-highlight-color: transparent;
+}
+
+.contacto-redes-icons a:active {
+    background: #2563eb;
+    color: #ffffff;
+    transform: scale(0.92);
+}
+
+@media (hover: hover) {
+    .contacto-redes-icons a:hover {
+        background: #2563eb;
+        color: #ffffff;
+        transform: translateY(-3px);
+        border-color: #3b82f6;
+        box-shadow: 0 6px 18px rgba(37, 99, 235, 0.45);
+    }
+}
+
+/* ============================================================
+   TARJETA DERECHA: FORMULARIO CORPORATIVO IMPECABLE
+   ============================================================ */
+
+.contacto-form-wrapper {
+    background: #ffffff;
+    border-radius: 24px;
+    padding: clamp(24px, 5vw, 42px) clamp(18px, 4vw, 34px);
+    box-shadow: 0 20px 45px rgba(2, 10, 23, 0.35);
+    position: relative;
+    border: 1px solid #dbeafe;
+}
+
+.contacto-form {
+    position: relative;
+}
+
+.form-group-custom {
+    margin-bottom: 15px;
+}
+
+.form-group-custom label {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 0.82rem;
+    font-weight: 700;
+    color: #071e40;
+    margin-bottom: 6px;
+    letter-spacing: -0.1px;
+}
+
+.form-group-custom label i {
+    color: #2563eb;
+    font-size: 0.85rem;
+    width: 16px;
+    text-align: center;
+}
+
+/* IMPORTANTÍSIMO PARA TELÉFONO: font-size 16px (1rem) evita el zoom invasivo de iOS */
+.form-control-custom {
+    width: 100%;
+    min-height: 48px; /* Táctil ergonómico */
+    padding: 12px 15px;
+    border: 1.5px solid #cbd5e1;
+    border-radius: 14px;
+    font-size: 1rem; 
+    color: #0f172a;
+    background: #f8fafc;
+    transition: all 0.25s ease;
+    outline: none;
+    -webkit-appearance: none;
+}
+
+.form-control-custom:focus {
+    border-color: #2563eb;
+    background: #ffffff;
+    box-shadow: 0 0 0 4px rgba(37, 99, 235, 0.12);
+}
+
+.form-control-custom::placeholder {
+    color: #94a3b8;
+    font-size: 0.9rem;
+}
+
+select.form-control-custom {
+    appearance: none;
+    -webkit-appearance: none;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='14' height='14' viewBox='0 0 24 24' fill='none' stroke='%23071e40' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpolyline points='6 9 12 15 18 9'%3E%3C/polyline%3E%3C/svg%3E");
+    background-repeat: no-repeat;
+    background-position: right 14px center;
+    padding-right: 42px;
+    cursor: pointer;
+}
+
+textarea.form-control-custom {
+    resize: vertical;
+    min-height: 105px;
+    line-height: 1.45;
+}
+
+/* ============================================================
+   BOTÓN DE ENVÍO ELEGANTE (OPTIMIZADO TOUCH)
+   ============================================================ */
+
+.btn-contacto {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    background: linear-gradient(135deg, #071e40 0%, #1d4ed8 100%);
+    color: #ffffff;
+    min-height: 52px;
+    padding: 14px 24px;
+    border-radius: 50px;
+    font-size: 0.95rem;
+    font-weight: 700;
+    border: none;
+    cursor: pointer;
+    box-shadow: 0 10px 25px rgba(29, 78, 216, 0.35);
+    letter-spacing: 0.4px;
+    width: 100%;
+    margin-top: 8px;
+    transition: all 0.25s ease;
+    -webkit-tap-highlight-color: transparent;
+}
+
+.btn-contacto:active {
+    transform: scale(0.98);
+    background: linear-gradient(135deg, #061a38 0%, #172554 100%);
+    box-shadow: 0 4px 12px rgba(29, 78, 216, 0.25);
+}
+
+@media (hover: hover) {
+    .btn-contacto:hover {
+        background: linear-gradient(135deg, #0c2b5e 0%, #2563eb 100%);
+        transform: translateY(-2px);
+        box-shadow: 0 12px 30px rgba(37, 99, 235, 0.45);
+    }
+}
+
+.btn-contacto i {
+    color: #93c5fd;
+    font-size: 1rem;
+    transition: transform 0.25s ease;
+}
+
+.btn-contacto:hover i,
+.btn-contacto:active i {
+    transform: translateX(4px);
+}
+
+/* ============================================================
+   AVISO DE TÉRMINOS
+   ============================================================ */
+
+.contacto-terminos {
+    display: flex;
+    gap: 10px;
+    align-items: flex-start;
+    font-size: 0.74rem;
+    color: #475569;
+    line-height: 1.45;
+    margin-top: 14px;
+    padding: 12px 14px;
+    background: #f8fafc;
+    border-radius: 12px;
+    border: 1px solid #e2e8f0;
+    border-left: 3px solid #2563eb;
+}
+
+.contacto-terminos i {
+    color: #2563eb;
+    font-size: 0.85rem;
+    margin-top: 2px;
+    flex-shrink: 0;
+}
+
+.contacto-terminos a {
+    color: #1d4ed8;
+    text-decoration: none;
+    font-weight: 700;
+}
+
+/* ============================================================
+   AJUSTES ESPECÍFICOS PARA PANTALLAS MÓVILES
+   ============================================================ */
+
+@media (max-width: 768px) {
+    .contacto-section {
+        padding-left: 12px;
+        padding-right: 12px;
+    }
+
+    .contacto-redes-icons {
+        justify-content: flex-start;
+    }
+
+    .contacto-info-wrapper {
+        margin-bottom: 20px;
+    }
+}
+
+/* Pantallas pequeñas (iPhone SE, Galaxy A, etc. <= 400px) */
+@media (max-width: 400px) {
+    .contacto-info-wrapper,
+    .contacto-form-wrapper {
+        padding: 20px 14px;
+        border-radius: 20px;
+    }
+
+    .contacto-info-item {
+        padding: 10px 12px;
+        gap: 11px;
+    }
+
+    .contacto-info-icon {
+        width: 38px;
+        height: 38px;
+        font-size: 1rem;
+    }
+
+    .contacto-info-content strong {
+        font-size: 0.82rem;
+    }
+
+    .btn-contacto {
+        font-size: 0.9rem;
+    }
+}
+
+/* ============================================================
+   RESPONSIVE FINAL - CONTACTO
+   El alto del header se controla únicamente desde sitio-comun.css.
+   ============================================================ */
+
+.contact-container-card,
+.contact-container-card .row,
+.contact-container-card [class*="col-"] {
+    min-width: 0;
+}
+
+.contact-container-card {
+    width: 100%;
+    overflow: hidden;
+}
+
+.info-box-contact,
+.info-value,
+.info-description,
+.form-description {
+    overflow-wrap: anywhere;
+    word-break: break-word;
+}
+
+@media (max-width: 991.98px) {
+    .contact-container-card {
+        padding: 28px !important;
+    }
+
+    .contact-container-card .border-right-custom {
+        padding-right: 0 !important;
+        margin-right: 0;
+    }
+}
+
+@media (max-width: 768px) {
+    .contact-container-card {
+        padding: 22px 18px !important;
+        border-radius: 18px;
+    }
+
+    .contact-container-card .row {
+        margin-left: 0;
+        margin-right: 0;
+    }
+
+    .contact-container-card [class*="col-"] {
+        padding-left: 0;
+        padding-right: 0;
+    }
+
+    .contact-title {
+        font-size: clamp(1.7rem, 8vw, 2.1rem);
+    }
+
+    .contact-subtitle {
+        padding-left: 4px;
+        padding-right: 4px;
+    }
+
+    .contacto-form-wrapper {
+        padding: 24px 18px;
+    }
+}
+
+@media (max-width: 576px) {
+    .contact-container-card {
+        padding: 18px 14px !important;
+        border-radius: 16px;
+    }
+
+    .contacto-info-wrapper,
+    .contacto-form-wrapper {
+        border-radius: 18px;
+    }
+
+    .contacto-info-item {
+        align-items: flex-start;
+    }
+
+    .contacto-info-content {
+        flex: 1 1 auto;
+    }
+
+    .contacto-redes-icons {
+        flex-wrap: wrap;
+    }
+
+    .form-row {
+        margin-left: 0;
+        margin-right: 0;
+    }
+
+    .form-row > .form-group {
+        padding-left: 0;
+        padding-right: 0;
+    }
+}
+
+@media (max-width: 380px) {
+    .contact-container-card {
+        padding: 14px 10px !important;
+    }
+
+    .contacto-form-wrapper,
+    .contacto-info-wrapper {
+        padding: 18px 12px;
+    }
+
+    .contacto-info-item {
+        padding: 10px;
+        gap: 10px;
+    }
+
+    .contacto-info-icon {
+        flex: 0 0 36px;
+        width: 36px;
+        height: 36px;
+    }
+
+    .form-control-custom {
+        padding-left: 12px;
+        padding-right: 12px;
+    }
+}
+
+/* ============================================================
+   RESPONSIVE HORIZONTAL - CELULARES EN LANDSCAPE
+   Mantiene las dos columnas cuando hay suficiente ancho,
+   reduciendo tamaños y espacios sin afectar el modo vertical.
+   ============================================================ */
+
+@media (max-width: 900px) and (orientation: landscape) and (max-height: 500px) {
+    .contacto-section {
+        padding-top: 30px;
+        padding-bottom: 28px;
+    }
+
+    .contacto-section .section-badge {
+        font-size: 0.62rem;
+        padding: 4px 11px;
+        margin-bottom: 7px;
+    }
+
+    .contacto-section .section-title-main {
+        font-size: 1.55rem;
+        line-height: 1.1;
+        margin-bottom: 5px;
+    }
+
+    .contacto-section .section-divider {
+        width: 48px;
+        height: 2px;
+        margin: 8px auto 10px;
+    }
+
+    .contacto-section .section-subtitle {
+        font-size: 0.74rem;
+        line-height: 1.35;
+        max-width: 650px;
+    }
+
+    .contact-container-card {
+        padding: 14px !important;
+        border-radius: 14px;
+    }
+
+    .contacto-info-wrapper,
+    .contacto-form-wrapper {
+        padding: 16px 15px;
+        border-radius: 16px;
+        margin-bottom: 0;
+    }
+
+    .contacto-info-header {
+        margin-bottom: 12px;
+    }
+
+    .contacto-info-header h3 {
+        font-size: 1.05rem;
+        margin-bottom: 3px;
+    }
+
+    .contacto-info-header p {
+        font-size: 0.72rem;
+        line-height: 1.35;
+    }
+
+    .contacto-info-items {
+        gap: 7px;
+    }
+
+    .contacto-info-item {
+        min-height: 46px;
+        padding: 7px 10px;
+        gap: 9px;
+        border-radius: 11px;
+    }
+
+    .contacto-info-icon {
+        width: 34px;
+        height: 34px;
+        border-radius: 9px;
+        font-size: 0.9rem;
+    }
+
+    .contacto-info-content span {
+        font-size: 0.58rem;
+        letter-spacing: 0.6px;
+    }
+
+    .contacto-info-content strong {
+        font-size: 0.72rem;
+        line-height: 1.2;
+    }
+
+    .contacto-redes {
+        margin-top: 12px;
+        padding-top: 10px;
+    }
+
+    .contacto-redes > span {
+        font-size: 0.6rem;
+        margin-bottom: 7px;
+    }
+
+    .contacto-redes-icons {
+        gap: 7px;
+    }
+
+    .contacto-redes-icons a {
+        width: 34px;
+        height: 34px;
+        border-radius: 9px;
+        font-size: 0.85rem;
+    }
+
+    .form-group-custom {
+        margin-bottom: 8px;
+    }
+
+    .form-group-custom label {
+        font-size: 0.68rem;
+        gap: 5px;
+        margin-bottom: 3px;
+    }
+
+    .form-control-custom {
+        min-height: 38px;
+        padding: 7px 10px;
+        border-radius: 9px;
+        font-size: 0.84rem;
+    }
+
+    .form-control-custom::placeholder {
+        font-size: 0.76rem;
+    }
+
+    textarea.form-control-custom {
+        min-height: 65px;
+    }
+
+    .btn-contacto {
+        min-height: 40px;
+        padding: 8px 16px;
+        font-size: 0.78rem;
+        margin-top: 3px;
+    }
+
+    .contacto-terminos {
+        gap: 7px;
+        font-size: 0.62rem;
+        line-height: 1.3;
+        margin-top: 8px;
+        padding: 7px 9px;
+    }
+}
+
+/* Ajustes adicionales para pantallas muy bajas */
+@media (max-width: 900px) and (orientation: landscape) and (max-height: 390px) {
+    .contacto-section {
+        padding-top: 20px;
+        padding-bottom: 18px;
+    }
+
+    .contacto-section .section-title-main {
+        font-size: 1.35rem;
+    }
+
+    .contacto-section .section-subtitle {
+        font-size: 0.68rem;
+    }
+
+    .contact-container-card {
+        padding: 10px !important;
+    }
+
+    .contacto-info-wrapper,
+    .contacto-form-wrapper {
+        padding: 11px 12px;
+    }
+
+    .contacto-info-header {
+        margin-bottom: 8px;
+    }
+
+    .contacto-info-header h3 {
+        font-size: 0.95rem;
+    }
+
+    .contacto-info-header p {
+        font-size: 0.65rem;
+    }
+
+    .contacto-info-items {
+        gap: 5px;
+    }
+
+    .contacto-info-item {
+        min-height: 40px;
+        padding: 5px 8px;
+        gap: 7px;
+    }
+
+    .contacto-info-icon {
+        width: 30px;
+        height: 30px;
+        font-size: 0.78rem;
+    }
+
+    .contacto-info-content span {
+        font-size: 0.52rem;
+    }
+
+    .contacto-info-content strong {
+        font-size: 0.65rem;
+    }
+
+    .contacto-redes {
+        margin-top: 8px;
+        padding-top: 7px;
+    }
+
+    .contacto-redes-icons a {
+        width: 30px;
+        height: 30px;
+        font-size: 0.75rem;
+    }
+
+    .form-group-custom {
+        margin-bottom: 5px;
+    }
+
+    .form-group-custom label {
+        font-size: 0.62rem;
+    }
+
+    .form-control-custom {
+        min-height: 34px;
+        padding: 5px 8px;
+        font-size: 0.76rem;
+    }
+
+    textarea.form-control-custom {
+        min-height: 50px;
+    }
+
+    .btn-contacto {
+        min-height: 34px;
+        padding: 6px 12px;
+        font-size: 0.7rem;
+    }
+
+    .contacto-terminos {
+        font-size: 0.56rem;
+        margin-top: 5px;
+        padding: 5px 7px;
+    }
+}
+
+@media (max-width: 900px) and (orientation: landscape) and (max-height: 390px) {
+    .contacto-section {
+        padding-top: 24px;
+        padding-bottom: 22px;
+    }
+
+    .contacto-section .section-title-main {
+        font-size: 1.35rem;
+    }
+
+    .contacto-section .section-subtitle {
+        display: none;
+    }
+
+    .contact-container-card {
+        padding: 10px !important;
+    }
+
+    .contacto-info-wrapper,
+    .contacto-form-wrapper {
+        padding: 12px;
+    }
+
+    .contacto-info-item {
+        min-height: 40px;
+        padding: 5px 8px;
+    }
+
+    .contacto-info-icon {
+        width: 30px;
+        height: 30px;
+    }
+
+    .form-group-custom {
+        margin-bottom: 6px;
+    }
+
+    .form-control-custom {
+        min-height: 34px;
+        padding: 5px 8px;
+    }
+
+    textarea.form-control-custom {
+        min-height: 52px;
+    }
+
+    .btn-contacto {
+        min-height: 36px;
+        padding: 6px 12px;
+    }
+}
